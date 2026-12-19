@@ -1,1258 +1,1403 @@
 {
-  "eqfkagsjq5bbl37cde71hr39rk@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-03-12 15:30:00+00:00",
-    "end": "2027-03-12 17:00:00+00:00"
-  },
-  "75b1a1rone6gjg2uv5kqqqa99g@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-11-11 15:30:00+00:00",
-    "end": "2027-11-11 17:00:00+00:00"
-  },
-  "93vg0r23r3epkqeeelp3j4kdq8@google.com": {
-    "summary": "H\u00d8STFERIE (G12)",
-    "start": "2027-10-06 10:00:00+00:00",
-    "end": "2027-10-06 11:00:00+00:00"
-  },
-  "4ns0fj8iot8mps5hi0l2maqt2o@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-12-01 15:30:00+00:00",
-    "end": "2027-12-01 17:00:00+00:00"
-  },
-  "nmlmlgf12uqb68var31si1rurk@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-01-30 09:00:00+00:00",
-    "end": "2027-01-30 10:30:00+00:00"
-  },
-  "et5a0ulugq3nb3hsab8fs49kv4@google.com": {
+  "8116o7hpvmeo8i6phgaqigin2c@google.com": {
     "summary": "Seriekamp (G12)",
-    "start": "2027-09-22 17:00:00+00:00",
-    "end": "2027-09-22 18:30:00+00:00"
-  },
-  "2sn1c22l3vhi3vtpvt71pca5u4@google.com": {
-    "summary": "Treningskamp (G12)",
-    "start": "2027-02-07 11:00:00+00:00",
-    "end": "2027-02-07 12:30:00+00:00"
-  },
-  "l43ekfcdmvr08cs8suirf4a77c@google.com": {
-    "summary": "Ullern (b) (G11)",
-    "start": "2026-09-15 17:10:00+00:00",
-    "end": "2026-09-15 18:20:00+00:00"
-  },
-  "rj2gtkmc6bqnku5j9ghu32lp6s@google.com": {
-    "summary": "P\u00c5SKEFERIE (G12)",
-    "start": "2027-03-24 11:00:00+00:00",
-    "end": "2027-03-24 12:00:00+00:00"
-  },
-  "gm66p449ihjfhifcmp2ueevfog@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-02-17 15:30:00+00:00",
-    "end": "2027-02-17 17:00:00+00:00"
-  },
-  "j0dhn84mh61jnq8du2ptjtqmh4@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-12-08 15:30:00+00:00",
-    "end": "2026-12-08 16:50:00+00:00"
-  },
-  "jur625npjtgipsu2o8at8ern9k@google.com": {
-    "summary": "Veitvet (B) (G11)",
-    "start": "2026-09-05 07:40:00+00:00",
-    "end": "2026-09-05 08:50:00+00:00"
-  },
-  "arrplaef8ashve4t62osri7tks@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-05-08 10:00:00+00:00",
-    "end": "2027-05-08 11:30:00+00:00"
-  },
-  "mgb2r3s622n1ku97cse12k70l4@google.com": {
-    "summary": "H\u00d8STFERIE (G12)",
-    "start": "2027-10-05 10:00:00+00:00",
-    "end": "2027-10-05 11:00:00+00:00"
-  },
-  "pegus55qp9hca2trn3ia4f38hc@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-11-06 15:30:00+00:00",
-    "end": "2026-11-06 16:55:00+00:00"
-  },
-  "5h858hv8juuglnu6pia60f7p14@google.com": {
-    "summary": "Ready(h) (G11)",
-    "start": "2026-10-14 17:10:00+00:00",
-    "end": "2026-10-14 18:20:00+00:00"
-  },
-  "o0ph93a5u5e27dcv1nf7pc4tqc@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-06-25 14:30:00+00:00",
-    "end": "2027-06-25 16:00:00+00:00"
-  },
-  "0gbfvmmdver0cfbm50edmdfdgs@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-09-04 10:00:00+00:00",
-    "end": "2027-09-04 11:30:00+00:00"
-  },
-  "t2ue3bpq97t574idnhnqia45b4@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-05-05 14:30:00+00:00",
-    "end": "2027-05-05 16:00:00+00:00"
-  },
-  "st3vq1ctcaui0lad19ui9pvqc8@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-11-30 15:30:00+00:00",
-    "end": "2027-11-30 16:30:00+00:00"
-  },
-  "o0m54civph2oe6t0rr73eltntc@google.com": {
-    "summary": "FORTUNA (H) (G11)",
-    "start": "2026-09-06 06:00:00+00:00",
-    "end": "2026-09-06 07:10:00+00:00"
-  },
-  "dnrjs84qa7q703ubu4r444mhfg@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-09-27 14:30:00+00:00",
-    "end": "2027-09-27 16:00:00+00:00"
-  },
-  "b3fjsgkdr7ie5k8um3peglgunk@google.com": {
-    "summary": "P\u00c5SKEFERIE (G12)",
-    "start": "2027-03-26 11:00:00+00:00",
-    "end": "2027-03-26 12:00:00+00:00"
-  },
-  "ltb5la2rt2c9onunkgq8v4bf80@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-06-08 14:30:00+00:00",
-    "end": "2027-06-08 16:00:00+00:00"
-  },
-  "nubikrejdbdls6paqi4h48v7t8@google.com": {
-    "summary": "Treningskamp (G12)",
-    "start": "2027-03-21 11:00:00+00:00",
-    "end": "2027-03-21 12:30:00+00:00"
-  },
-  "1bdsa9lpg5327p4pda8u4pf8ks@google.com": {
-    "summary": "Treningskamp (G12)",
-    "start": "2027-06-26 10:00:00+00:00",
-    "end": "2027-06-26 11:30:00+00:00"
-  },
-  "fbob1udrjhcj87g73nchs3qfv8@google.com": {
-    "summary": "P\u00c5SKEFERIE (G12)",
-    "start": "2027-03-27 11:00:00+00:00",
-    "end": "2027-03-27 12:00:00+00:00"
-  },
-  "3knsp4hkiesct932jir0u9r7co@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-09-01 14:30:00+00:00",
-    "end": "2027-09-01 16:00:00+00:00"
-  },
-  "29uhvp4i852l3tiifpjq6oeog4@google.com": {
-    "summary": "H\u00d8STFERIE (G12)",
-    "start": "2027-10-08 10:00:00+00:00",
-    "end": "2027-10-08 11:00:00+00:00"
-  },
-  "lmo7hvhus02mork3nvmddigv7c@google.com": {
-    "summary": "TNN (H) (G11)",
-    "start": "2026-09-06 11:50:00+00:00",
-    "end": "2026-09-06 13:00:00+00:00"
-  },
-  "lsikd52kq7eo368vmmcpkdgpa4@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-09-11 10:00:00+00:00",
-    "end": "2027-09-11 11:30:00+00:00"
-  },
-  "i7ookt23crtapblbgckfrim6h8@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-09-10 14:30:00+00:00",
-    "end": "2027-09-10 16:00:00+00:00"
-  },
-  "f88qll57p4houafoc895mt5058@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-08-06 14:30:00+00:00",
-    "end": "2027-08-06 16:00:00+00:00"
-  },
-  "kkd6glnqu3i25ufl1rc63ejt9g@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-03-20 09:00:00+00:00",
-    "end": "2027-03-20 10:30:00+00:00"
-  },
-  "trfnclgkkocjr78bhlfip197bk@google.com": {
-    "summary": "G12 - Trening  (G12)",
-    "start": "2027-02-15 15:30:00+00:00",
-    "end": "2027-02-15 17:00:00+00:00"
-  },
-  "dlogr8l20fjn7ei4brfhahr72s@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-04-26 14:30:00+00:00",
-    "end": "2027-04-26 16:00:00+00:00"
-  },
-  "uu14gqdoesdt6e7ng2e4evodck@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-01-23 09:00:00+00:00",
-    "end": "2027-01-23 10:30:00+00:00"
-  },
-  "i70t0c7ev6ev4trqi0bdr1ee5s@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-04-19 14:30:00+00:00",
-    "end": "2027-04-19 16:00:00+00:00"
-  },
-  "atj2p8jf4rb36mcb8q7i71ctss@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-05-25 14:30:00+00:00",
-    "end": "2027-05-25 16:00:00+00:00"
-  },
-  "leqhh1bmrke467uhfvj32oa1e4@google.com": {
-    "summary": "STJERNE CUP (G11)",
-    "start": "2026-09-04 10:00:00+00:00",
-    "end": "2026-09-04 11:10:00+00:00"
-  },
-  "l558pvagkohrudfk8k8gmv0k10@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-08-21 08:00:00+00:00",
-    "end": "2027-08-21 09:30:00+00:00"
-  },
-  "ct2oe036gi1rjjq2m97b4ubbck@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-04-13 14:30:00+00:00",
-    "end": "2027-04-13 16:00:00+00:00"
-  },
-  "kkl6d2lot12dco94gtkvfgeufo@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-01-22 15:30:00+00:00",
-    "end": "2027-01-22 17:00:00+00:00"
-  },
-  "nvusd5kjiam2stomi9v84ulpsk@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-08-25 14:30:00+00:00",
-    "end": "2026-08-25 15:45:00+00:00"
-  },
-  "8vo86ld6vskv8vng0pmpkd8mds@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-01-09 09:00:00+00:00",
-    "end": "2027-01-09 10:30:00+00:00"
-  },
-  "89pikls7jrkr1qdt7rird4d0ns@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-10-12 14:30:00+00:00",
-    "end": "2026-10-12 15:55:00+00:00"
-  },
-  "g0nsturb7mrjvdivpdclptrbj0@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-02-02 15:30:00+00:00",
-    "end": "2027-02-02 17:00:00+00:00"
-  },
-  "3l4oplqdno3273i78tvh1fu174@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-01-12 15:30:00+00:00",
-    "end": "2027-01-12 17:00:00+00:00"
-  },
-  "9sl6692t13fmkppvroemihn1u0@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-04-24 10:00:00+00:00",
-    "end": "2027-04-24 11:30:00+00:00"
-  },
-  "itghlf8j7f95qb694h36a6tn28@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-12-03 15:30:00+00:00",
-    "end": "2027-12-03 17:00:00+00:00"
-  },
-  "f3bmdg0n5p5ghme0fcqhrin4kg@google.com": {
-    "summary": "H\u00d8STFERIE (G12)",
-    "start": "2027-10-04 10:00:00+00:00",
-    "end": "2027-10-04 11:00:00+00:00"
-  },
-  "mtvepiaht96n8deim73ge3b074@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-06-23 14:30:00+00:00",
-    "end": "2027-06-23 16:00:00+00:00"
-  },
-  "vr3c26vjt59i9rg3ojbqee7jc8@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-06-12 10:00:00+00:00",
-    "end": "2027-06-12 11:30:00+00:00"
-  },
-  "1jhsiigvr9qnhbonc8r0pfmkqo@google.com": {
-    "summary": "G12 - Trening (G12)",
-    "start": "2027-10-18 14:30:00+00:00",
-    "end": "2027-10-18 16:00:00+00:00"
-  },
-  "58adlla3hhi89a5l4v1aihnmps@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-10-23 14:50:00+00:00",
-    "end": "2026-10-23 15:56:00+00:00"
-  },
-  "qgnjfmp3f5bcfsricuf2uaug8s@google.com": {
-    "summary": "ANNERLEDESDAG (G12)",
-    "start": "2027-02-12 15:30:00+00:00",
-    "end": "2027-02-12 16:30:00+00:00"
-  },
-  "j09ch0ec34aehihv9j1mmudp0c@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-11-05 15:30:00+00:00",
-    "end": "2027-11-05 17:00:00+00:00"
-  },
-  "f1o63qu7vf4rfgcsb33caos5lo@google.com": {
-    "summary": "STJERNE CUP (G11)",
-    "start": "2026-09-06 06:00:00+00:00",
-    "end": "2026-09-06 07:10:00+00:00"
-  },
-  "75ud6ud0h3tvdh1k57qv59kcv0@google.com": {
-    "summary": "Lyn (b) (G11)",
-    "start": "2026-09-02 17:10:00+00:00",
-    "end": "2026-09-02 18:20:00+00:00"
-  },
-  "7fr1urju5urtdb6sb6ks3obi8k@google.com": {
-    "summary": "G12 - Trening (G12)",
-    "start": "2027-11-29 15:30:00+00:00",
-    "end": "2027-11-29 17:00:00+00:00"
-  },
-  "rgqhcbe4rmsnjfpteao2lp03ms@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-08-31 14:30:00+00:00",
-    "end": "2027-08-31 16:00:00+00:00"
-  },
-  "smb5q8hb9ptcj88cu89tbbja70@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-09-15 14:30:00+00:00",
-    "end": "2027-09-15 16:00:00+00:00"
-  },
-  "5c41t9og92bj73ngt3unrtphn8@google.com": {
-    "summary": "G12 - Trening (G12)",
-    "start": "2027-12-06 15:30:00+00:00",
-    "end": "2027-12-06 17:00:00+00:00"
-  },
-  "8l2bnolae02l31pvm4nkbdqrg0@google.com": {
-    "summary": "ELITETILTAK (G12)",
-    "start": "2027-04-10 10:00:00+00:00",
-    "end": "2027-04-10 11:30:00+00:00"
-  },
-  "62n8uti6701k44ve1fqfb1jac8@google.com": {
-    "summary": "AIK (G11)",
-    "start": "2026-11-21 08:30:00+00:00",
-    "end": "2026-11-21 09:40:00+00:00"
-  },
-  "2hl978m118q86bvs6rjr437jco@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-07-28 14:30:00+00:00",
-    "end": "2027-07-28 16:00:00+00:00"
-  },
-  "0ro4hdi6v3i6t0amjt3frtod2o@google.com": {
-    "summary": "H\u00d8STFERIE (G12)",
-    "start": "2027-02-23 11:00:00+00:00",
-    "end": "2027-02-23 12:00:00+00:00"
-  },
-  "j3t0s7cm73hfclu8k726ukfg1o@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-05-14 14:30:00+00:00",
-    "end": "2027-05-14 16:00:00+00:00"
-  },
-  "vsvu1fas4r1m0edua2k4cj3spc@google.com": {
-    "summary": "Treningskamp (G12)",
-    "start": "2027-11-27 11:00:00+00:00",
-    "end": "2027-11-27 12:30:00+00:00"
-  },
-  "5v83ltiqcju48jjv7bo6takock@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-06-11 14:30:00+00:00",
-    "end": "2027-06-11 16:00:00+00:00"
-  },
-  "ler0u1mg3qnc08eard1uia0cpc@google.com": {
-    "summary": "SESONGAVSLUTNING (G12)",
-    "start": "2027-12-08 17:00:00+00:00",
-    "end": "2027-12-08 18:00:00+00:00"
-  },
-  "2nl5ba8745resfit1fd3680vro@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-01-16 09:00:00+00:00",
-    "end": "2027-01-16 10:30:00+00:00"
-  },
-  "mo1doneso9u013kklr8ruok314@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-09-01 14:30:00+00:00",
-    "end": "2026-09-01 15:45:00+00:00"
-  },
-  "evl3f2u4vs7bsjj7pkllm961l0@google.com": {
-    "summary": "G12 - Trening (G12)",
-    "start": "2027-10-25 14:30:00+00:00",
-    "end": "2027-10-25 16:00:00+00:00"
-  },
-  "clpnl7de7f4h94p8fq2e1t92kk@google.com": {
-    "summary": "FC Oslo (h) (G11)",
-    "start": "2026-12-06 11:00:00+00:00",
-    "end": "2026-12-06 12:30:00+00:00"
-  },
-  "7eaekgak3dd7tbikl82mot97q8@google.com": {
-    "summary": "STJERNE CUP (G11)",
-    "start": "2026-09-05 06:00:00+00:00",
-    "end": "2026-09-05 07:10:00+00:00"
-  },
-  "ifm9uj6o1kmdcr35v8jcmjr8rs@google.com": {
-    "summary": "G11 Trening (G11)",
-    "start": "2026-12-07 15:30:00+00:00",
-    "end": "2026-12-07 17:00:00+00:00"
-  },
-  "6un24gm8dts6r05r7tuqq2vq0c@google.com": {
-    "summary": "H\u00d8STFERIE (G12)",
-    "start": "2027-02-24 11:00:00+00:00",
-    "end": "2027-02-24 12:00:00+00:00"
+    "start": "2027-10-23 10:00:00+00:00",
+    "end": "2027-10-23 11:30:00+00:00"
+  },
+  "s62ed06qfmje6cur2tv0mln2fk@google.com": {
+    "summary": "AUDI CUP (G12)",
+    "start": "2027-07-30 10:00:00+00:00",
+    "end": "2027-07-30 11:30:00+00:00"
   },
   "5qlu63nl4d1kuqphnajf2sbghk@google.com": {
     "summary": "G12 Forsvar - Kontring (G12)",
     "start": "2027-03-17 15:30:00+00:00",
     "end": "2027-03-17 17:00:00+00:00"
   },
-  "27cu2bqod0imcjha6qgobpn7c4@google.com": {
-    "summary": "G12 - Trening  (G12)",
-    "start": "2027-03-29 14:30:00+00:00",
-    "end": "2027-03-29 16:00:00+00:00"
-  },
-  "h5n2hpv8bneot9tmsjin8itq5k@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-09-21 14:30:00+00:00",
-    "end": "2027-09-21 16:00:00+00:00"
-  },
-  "srf9vblqvudi86n9hjf2j8dl9c@google.com": {
+  "uu14gqdoesdt6e7ng2e4evodck@google.com": {
     "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-08-25 14:30:00+00:00",
-    "end": "2027-08-25 16:00:00+00:00"
-  },
-  "fe6v5o1pf8bkurb8j4drmjodp4@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-02-09 15:30:00+00:00",
-    "end": "2027-02-09 17:00:00+00:00"
-  },
-  "1irm08ba9capqo46abf9sn27ak@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-04-07 14:30:00+00:00",
-    "end": "2027-04-07 16:00:00+00:00"
-  },
-  "0k4gpvrv2crf4up5hh5unj1s48@google.com": {
-    "summary": "R\u00f8a(h) (G11)",
-    "start": "2026-09-09 17:10:00+00:00",
-    "end": "2026-09-09 18:20:00+00:00"
-  },
-  "sjuf00f55cn1ioiutnbribjmnk@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-08-30 14:30:00+00:00",
-    "end": "2027-08-30 16:00:00+00:00"
-  },
-  "bh88f65bi1vte5ek5i5cg2ok54@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-10-30 10:00:00+00:00",
-    "end": "2027-10-30 11:30:00+00:00"
-  },
-  "gegnggj5dr7bfh34v8o92f157g@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-04-09 14:30:00+00:00",
-    "end": "2027-04-09 16:00:00+00:00"
-  },
-  "dnkp5p8q0kdq0kdl007he68078@google.com": {
-    "summary": "KNIKSEN CUP (G12)",
-    "start": "2027-11-13 11:00:00+00:00",
-    "end": "2027-11-13 12:30:00+00:00"
-  },
-  "mihvj7hn9v4eup74e3fthu0u1g@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-08-05 14:30:00+00:00",
-    "end": "2027-08-05 16:00:00+00:00"
-  },
-  "13p7pl5l3uvtqv6q9290rv584o@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-06-22 14:30:00+00:00",
-    "end": "2027-06-22 16:00:00+00:00"
-  },
-  "49ukuc1tgtdavks9g9qmomdqjk@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-09-14 14:30:00+00:00",
-    "end": "2027-09-14 16:00:00+00:00"
-  },
-  "ovsq130pns6r421kq0f6kslnf4@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-09-06 14:30:00+00:00",
-    "end": "2027-09-06 16:00:00+00:00"
-  },
-  "qheabtbi9d6lokino365kipk2o@google.com": {
-    "summary": "G12 - Trening  (G12)",
-    "start": "2027-01-11 15:30:00+00:00",
-    "end": "2027-01-11 17:00:00+00:00"
-  },
-  "dsujjid09ihsmomodk76s0ja2s@google.com": {
-    "summary": "ANNERLEDESDAG (G12)",
-    "start": "2027-08-06 14:00:00+00:00",
-    "end": "2027-08-06 15:00:00+00:00"
-  },
-  "iora16ft2bcfbdlomp5qs298h8@google.com": {
-    "summary": "Treningskamp (G12)",
-    "start": "2027-01-31 11:00:00+00:00",
-    "end": "2027-01-31 12:30:00+00:00"
-  },
-  "is16t606mgmdlkaupkmmiusqvg@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-10-05 14:30:00+00:00",
-    "end": "2026-10-05 15:30:00+00:00"
-  },
-  "uc34flp2ddqn5larpol0q3t78c@google.com": {
-    "summary": "G12 - Trening  (G12)",
-    "start": "2027-03-08 15:30:00+00:00",
-    "end": "2027-03-08 17:00:00+00:00"
-  },
-  "tprcigi95nu76jes8l049ln8mg@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-04-23 14:30:00+00:00",
-    "end": "2027-04-23 16:00:00+00:00"
-  },
-  "qdhad59r9jgmo6oiiicha0oohg@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-06-15 14:30:00+00:00",
-    "end": "2027-06-15 16:00:00+00:00"
-  },
-  "0r3fs9g1lq7esacis454po4978@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-04-27 14:30:00+00:00",
-    "end": "2027-04-27 16:00:00+00:00"
-  },
-  "4l659p1actmicdai71q1r0i63c@google.com": {
-    "summary": "P\u00c5SKEFERIE (G12)",
-    "start": "2027-03-22 11:00:00+00:00",
-    "end": "2027-03-22 12:00:00+00:00"
-  },
-  "3l73524lm8resuul9ab2750ubc@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-06-09 17:00:00+00:00",
-    "end": "2027-06-09 18:30:00+00:00"
-  },
-  "5akbccrv74ootig7m8vp4b0av8@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-03-06 09:00:00+00:00",
-    "end": "2027-03-06 10:30:00+00:00"
-  },
-  "1cehc6ignimg03m6leh38jpbb8@google.com": {
-    "summary": "Spillersamtale ",
-    "start": "2026-12-07 14:15:00+00:00",
-    "end": "2026-12-07 15:15:00+00:00"
-  },
-  "m9gc161jhgu8bakpvj0m9m75bk@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-06-18 14:30:00+00:00",
-    "end": "2027-06-18 16:00:00+00:00"
-  },
-  "t7478idlu18aa0nft811bfovuk@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-10-17 08:00:00+00:00",
-    "end": "2026-10-17 09:30:00+00:00"
-  },
-  "ctf0g0s9erva16jfv6h7iu6o94@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-12-08 15:30:00+00:00",
-    "end": "2027-12-08 17:00:00+00:00"
-  },
-  "tlropr8414bhk1dg0q6p08srec@google.com": {
-    "summary": "Treningskamp (G12)",
-    "start": "2027-03-14 11:00:00+00:00",
-    "end": "2027-03-14 12:30:00+00:00"
-  },
-  "i57cqr7sqaccgjk3f0sd7bp9cc@google.com": {
-    "summary": "Snar\u00f8ya (h) (G11)",
-    "start": "2026-11-18 18:15:00+00:00",
-    "end": "2026-11-18 19:15:00+00:00"
-  },
-  "pe9udg7th5g92na87k0t4g838k@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-10-22 14:30:00+00:00",
-    "end": "2027-10-22 16:00:00+00:00"
-  },
-  "qruhv0g5q0jn6dutr8m7mq63oc@google.com": {
-    "summary": "G11 Forsvar - Kontring (G11)",
-    "start": "2026-09-11 14:30:00+00:00",
-    "end": "2026-09-11 15:50:00+00:00"
-  },
-  "tj5h725ls5rkagkep72v9m9k6o@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-09-21 14:30:00+00:00",
-    "end": "2026-09-21 15:55:00+00:00"
-  },
-  "vmdo9f0ivsk6q3snfm1m777lg0@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-08-11 14:30:00+00:00",
-    "end": "2027-08-11 16:00:00+00:00"
-  },
-  "tljfuhr633ar17t08d2jlr1qbg@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-08-26 14:30:00+00:00",
-    "end": "2026-08-26 15:55:00+00:00"
-  },
-  "lhtr3m1vuaq8465qi3k68l34mo@google.com": {
-    "summary": "G11 Trening (G11)",
-    "start": "2026-11-30 15:30:00+00:00",
-    "end": "2026-11-30 16:58:00+00:00"
-  },
-  "067migjdq99uc85qs39jkeedn4@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-10-15 14:30:00+00:00",
-    "end": "2027-10-15 16:00:00+00:00"
-  },
-  "la4ld8d1ie5ge1ftlunfi5d7cc@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-08-13 14:30:00+00:00",
-    "end": "2027-08-13 16:00:00+00:00"
-  },
-  "0bgerd0plm4on2gqpr2r563q20@google.com": {
-    "summary": "H\u00d8STFERIE (G12)",
-    "start": "2027-02-26 11:00:00+00:00",
-    "end": "2027-02-26 12:00:00+00:00"
-  },
-  "omqaqnv54arp0g2ogs8appmijc@google.com": {
-    "summary": "G11 Trening (G11)",
-    "start": "2026-10-06 14:30:00+00:00",
-    "end": "2026-10-06 15:50:00+00:00"
-  },
-  "u1353gl9slap6veshi5mst38dc@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-09-25 10:00:00+00:00",
-    "end": "2027-09-25 11:30:00+00:00"
-  },
-  "v19f8iuc2hnub0j4e10iqdo4m0@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-04-21 14:30:00+00:00",
-    "end": "2027-04-21 16:00:00+00:00"
-  },
-  "pfjh5nrbrh62tqknosdfjam7tg@google.com": {
-    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
-    "start": "2027-06-07 13:45:00+00:00",
-    "end": "2027-06-07 14:45:00+00:00"
-  },
-  "47b5gpfq3b1k4p0a9915rqeprk@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-10-26 14:30:00+00:00",
-    "end": "2027-10-26 15:30:00+00:00"
-  },
-  "bj50i6ae3k6f3pl5sc76jlk514@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-08-10 14:30:00+00:00",
-    "end": "2027-08-10 16:00:00+00:00"
-  },
-  "lv0t6vbp99r78kdd89jr32ur1s@google.com": {
-    "summary": "G11 Forsvar - Kontring (G11)",
-    "start": "2026-11-03 15:30:00+00:00",
-    "end": "2026-11-03 16:55:00+00:00"
-  },
-  "umjve26gll9gf271t2tj4v4p54@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-07-27 14:30:00+00:00",
-    "end": "2027-07-27 16:00:00+00:00"
-  },
-  "a5v7o20qn46vrfrcksn3v07ldk@google.com": {
-    "summary": "G11 Trening (G11)",
-    "start": "2026-11-09 15:30:00+00:00",
-    "end": "2026-11-09 16:55:00+00:00"
-  },
-  "pi4evbdlkhn34jthvc3btdojok@google.com": {
-    "summary": "G12 - Trening (G12)",
-    "start": "2027-11-22 15:30:00+00:00",
-    "end": "2027-11-22 17:00:00+00:00"
-  },
-  "bip3he56b9486nei13ks31eilo@google.com": {
-    "summary": "Skeid(b) (G11)",
-    "start": "2026-10-21 17:10:00+00:00",
-    "end": "2026-10-21 18:20:00+00:00"
-  },
-  "5l072enh7uj41fom0tbpnn76fs@google.com": {
-    "summary": "G12 - Trening  (G12)",
-    "start": "2027-04-05 14:30:00+00:00",
-    "end": "2027-04-05 16:00:00+00:00"
-  },
-  "k1ij8rdrvcpk339hlgiruk4k5k@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-03-31 14:30:00+00:00",
-    "end": "2027-03-31 16:00:00+00:00"
-  },
-  "bpei92fn9b6nbkjng3ekp5dj8s@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-02-06 09:00:00+00:00",
-    "end": "2027-02-06 10:30:00+00:00"
-  },
-  "mrm1f848u7qgafcukqg0020p1s@google.com": {
-    "summary": "L\u00d8RENSKOG (H) (G11)",
-    "start": "2026-09-13 09:00:00+00:00",
-    "end": "2026-09-13 17:20:00+00:00"
-  },
-  "kib3ugdrtjfclev844ngeqqa4g@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-01-15 15:30:00+00:00",
-    "end": "2027-01-15 17:00:00+00:00"
-  },
-  "oakepdbijbmndhqs2telgrt2co@google.com": {
-    "summary": "G12 - Trening (G12)",
-    "start": "2027-11-08 15:30:00+00:00",
-    "end": "2027-11-08 17:00:00+00:00"
-  },
-  "lutqslh5nefis4b4uib6pk6mr8@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-12-04 15:30:00+00:00",
-    "end": "2026-12-04 16:30:00+00:00"
-  },
-  "vbm9781rbvqf8p6trukp5trujo@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-11-02 15:30:00+00:00",
-    "end": "2027-11-02 16:30:00+00:00"
-  },
-  "st4dtqbfdecoo6eu4s42pmlaag@google.com": {
-    "summary": "G11 Forsvar - Kontring (G11)",
-    "start": "2026-12-05 09:00:00+00:00",
-    "end": "2026-12-05 10:25:00+00:00"
-  },
-  "0hokmca1iu7h27h7uqvcp10v6g@google.com": {
-    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
-    "start": "2027-09-20 13:45:00+00:00",
-    "end": "2027-09-20 14:45:00+00:00"
-  },
-  "icmpun40qia20tv1tj58g153l4@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-11-23 15:30:00+00:00",
-    "end": "2027-11-23 16:30:00+00:00"
-  },
-  "tvuesbsr392i2pj53acpg1qajo@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-03-13 09:00:00+00:00",
-    "end": "2027-03-13 10:30:00+00:00"
-  },
-  "84an0bjou6a9v745q79lm6s8bk@google.com": {
-    "summary": "Korsvoll (h) (G11)",
-    "start": "2026-09-23 17:10:00+00:00",
-    "end": "2026-09-23 18:20:00+00:00"
-  },
-  "jcocdl9a2fp7kto4k0eloau4l4@google.com": {
-    "summary": "KNIKSEN CUP (G12)",
-    "start": "2027-11-14 11:00:00+00:00",
-    "end": "2027-11-14 12:30:00+00:00"
-  },
-  "6abjv01a9d1i731li42qgp3d24@google.com": {
-    "summary": "H\u00d8STFERIE (G12)",
-    "start": "2027-02-22 11:00:00+00:00",
-    "end": "2027-02-22 12:00:00+00:00"
-  },
-  "4miai69pau66lq62vi6j31h2b8@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-04-06 14:30:00+00:00",
-    "end": "2027-04-06 16:00:00+00:00"
-  },
-  "rbf2ot7nsdnjue54fs6or4nf5o@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-06-21 14:30:00+00:00",
-    "end": "2027-06-21 16:00:00+00:00"
-  },
-  "or9tmp2oefb8866lc0rn6m4mhk@google.com": {
-    "summary": "Buvik IL (B) (G11)",
-    "start": "2026-09-05 14:20:00+00:00",
-    "end": "2026-09-05 15:30:00+00:00"
-  },
-  "p4l4tupgv66v5pu4630j23o82g@google.com": {
-    "summary": "H\u00f8ydem\u00e5ling (G11)",
-    "start": "2026-12-07 15:00:00+00:00",
-    "end": "2026-12-07 16:00:00+00:00"
-  },
-  "ujdvbkra5qapq2j1rt4qdfvtbo@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-02-19 15:30:00+00:00",
-    "end": "2027-02-19 17:00:00+00:00"
-  },
-  "gdcth2fo4884goe9gst79j7sa4@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-04-28 14:30:00+00:00",
-    "end": "2027-04-28 16:00:00+00:00"
-  },
-  "ka77kbk05i3q2i66vh3b5tbbuc@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-11-03 15:30:00+00:00",
-    "end": "2027-11-03 17:00:00+00:00"
-  },
-  "risqbv04maf13o9eftatgiokkc@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-08-17 14:30:00+00:00",
-    "end": "2027-08-17 16:00:00+00:00"
-  },
-  "dhls9kqbv0i4tci2c21k75ufh4@google.com": {
-    "summary": "G11 Forsvar - Kontring (G11)",
-    "start": "2026-09-22 14:30:00+00:00",
-    "end": "2026-09-22 15:45:00+00:00"
-  },
-  "uigmhhsmh1f00ssfeh71bnu364@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-11-28 09:00:00+00:00",
-    "end": "2026-11-28 10:00:00+00:00"
-  },
-  "m42dh1chd9tsk8q1ltg39e27ug@google.com": {
-    "summary": "ELITETILTAK (G12)",
-    "start": "2027-08-15 10:00:00+00:00",
-    "end": "2027-08-15 11:30:00+00:00"
-  },
-  "h4ivt2147r3idm2lne0f1gkmmg@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-01-27 15:30:00+00:00",
-    "end": "2027-01-27 17:00:00+00:00"
-  },
-  "6qgelth3qtf0j8lg73mb7j3g2o@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-08-18 17:00:00+00:00",
-    "end": "2027-08-18 18:30:00+00:00"
-  },
-  "mq100tnmelnlo0o5trecs162ls@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-02-16 15:30:00+00:00",
-    "end": "2027-02-16 17:00:00+00:00"
-  },
-  "1pc40kn35f5dc21pq1ccmcnqc4@google.com": {
-    "summary": "G11 Forsvar - Kontring (G11)",
-    "start": "2026-10-27 15:30:00+00:00",
-    "end": "2026-10-27 16:55:00+00:00"
-  },
-  "tt1buashe6skck8b1omh6i7ru4@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-05-03 14:30:00+00:00",
-    "end": "2027-05-03 16:00:00+00:00"
-  },
-  "rjkbblrd9d5nkuap9tocv0qnok@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-03-16 15:30:00+00:00",
-    "end": "2027-03-16 17:00:00+00:00"
-  },
-  "kkfdarfcpjc7imr0rqddnsrahk@google.com": {
-    "summary": "Kjels\u00e5s bl\u00e5 (h) (G11)",
-    "start": "2026-08-19 17:10:00+00:00",
-    "end": "2026-08-19 18:20:00+00:00"
-  },
-  "gv75854tim66vvr3at2kkpi290@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-07-20 14:30:00+00:00",
-    "end": "2027-07-20 16:00:00+00:00"
-  },
-  "anchif24e8v8bak9ssci3nq0kc@google.com": {
-    "summary": "Treningskamp (G12)",
-    "start": "2027-01-17 11:00:00+00:00",
-    "end": "2027-01-17 12:30:00+00:00"
-  },
-  "edlrcn8bagih9ar1rtbh1vue7o@google.com": {
-    "summary": "KNIKSEN CUP (G12)",
-    "start": "2027-11-12 11:00:00+00:00",
-    "end": "2027-11-12 12:30:00+00:00"
-  },
-  "7j01qr9lfhami2g2ssri4sup5o@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-05-27 14:30:00+00:00",
-    "end": "2027-05-27 16:00:00+00:00"
-  },
-  "8glqg4nevpvfvifiblhfcgg924@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-05-26 14:30:00+00:00",
-    "end": "2027-05-26 16:00:00+00:00"
-  },
-  "b76ofbp3j1a5194vu3d54op02g@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-10-16 10:00:00+00:00",
-    "end": "2027-10-16 11:30:00+00:00"
-  },
-  "bi56llv6naah9q3k0n4bvguq48@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-04-03 08:00:00+00:00",
-    "end": "2027-04-03 09:30:00+00:00"
-  },
-  "rojmpblj0gtc90r2nbro9hvdj8@google.com": {
-    "summary": "FFK (h) (G12)",
-    "start": "2027-01-24 11:00:00+00:00",
-    "end": "2027-01-24 12:30:00+00:00"
-  },
-  "qfctovokg0r9kv5uadq6vc0ai8@google.com": {
-    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
-    "start": "2027-03-08 14:45:00+00:00",
-    "end": "2027-03-08 15:45:00+00:00"
-  },
-  "qo36s51kb3m512gk9mmnoakb44@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-07-23 14:30:00+00:00",
-    "end": "2027-07-23 16:00:00+00:00"
-  },
-  "2vb0qkshm35a5j6f1sannupr18@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-08-27 14:30:00+00:00",
-    "end": "2027-08-27 16:00:00+00:00"
-  },
-  "qmjftapchariuc8vluo1isopno@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-01-26 15:30:00+00:00",
-    "end": "2027-01-26 17:00:00+00:00"
-  },
-  "4hsf16c3ecv4gk9ub40fdk1720@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-05-22 10:00:00+00:00",
-    "end": "2027-05-22 11:30:00+00:00"
+    "start": "2027-01-23 09:00:00+00:00",
+    "end": "2027-01-23 10:30:00+00:00"
   },
   "33dfp09o8o1ld0r60b2lebq014@google.com": {
     "summary": "G12 Angrep - Gjenvinning (G12)",
     "start": "2027-09-24 14:30:00+00:00",
     "end": "2027-09-24 16:00:00+00:00"
   },
-  "tuvuiq3hisdi51s988grb5tnsk@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-11-10 15:30:00+00:00",
-    "end": "2026-11-10 17:00:00+00:00"
+  "leqhh1bmrke467uhfvj32oa1e4@google.com": {
+    "summary": "STJERNE CUP (G11)",
+    "start": "2026-09-04 10:00:00+00:00",
+    "end": "2026-09-04 11:10:00+00:00"
   },
-  "7rq0qhcq1krss6nvgm6mvhtrb8@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-04-30 14:30:00+00:00",
-    "end": "2027-04-30 16:00:00+00:00"
-  },
-  "3hj5gkdcc0lk8a8oalmqp4md00@google.com": {
-    "summary": "G12 - Trening (G12)",
-    "start": "2027-11-01 15:30:00+00:00",
-    "end": "2027-11-01 17:00:00+00:00"
-  },
-  "nlgmsggiouuiic6nnf5m37qab0@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-09-08 14:30:00+00:00",
-    "end": "2027-09-08 16:00:00+00:00"
-  },
-  "6fo8dp6rlt800msdsfg59l0ldg@google.com": {
-    "summary": "FUTURE ELITE CUP (G12)",
-    "start": "2027-05-28 07:00:00+00:00",
-    "end": "2027-05-28 08:30:00+00:00"
-  },
-  "8116o7hpvmeo8i6phgaqigin2c@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-10-23 10:00:00+00:00",
-    "end": "2027-10-23 11:30:00+00:00"
-  },
-  "gbehemvg5vkbiqkqdqebdhufqs@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-08-09 14:30:00+00:00",
-    "end": "2027-08-09 16:00:00+00:00"
-  },
-  "bd664p776paollu8rcov3868h0@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-10-29 14:30:00+00:00",
-    "end": "2027-10-29 16:00:00+00:00"
-  },
-  "kcn7ot3dlltp72vrqv5uorlol8@google.com": {
+  "dsujjid09ihsmomodk76s0ja2s@google.com": {
     "summary": "ANNERLEDESDAG (G12)",
-    "start": "2027-11-05 15:00:00+00:00",
-    "end": "2027-11-05 16:00:00+00:00"
-  },
-  "m28k16jla3vbh90iq5a9vfu418@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-12-01 15:30:00+00:00",
-    "end": "2026-12-01 16:50:00+00:00"
-  },
-  "17rmta8ramh4sgs08046htqkdg@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-01-19 15:30:00+00:00",
-    "end": "2027-01-19 17:00:00+00:00"
-  },
-  "5h738dslihk2s39ab147sb9s70@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-11-09 15:30:00+00:00",
-    "end": "2027-11-09 16:30:00+00:00"
-  },
-  "q0c9gvq0km9ta5tngm6vs368nk@google.com": {
-    "summary": "G11 Trening (G11)",
-    "start": "2026-11-25 15:30:00+00:00",
-    "end": "2026-11-25 16:55:00+00:00"
-  },
-  "ua8am8nsleqm9n1i55607mjlgs@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-08-04 14:30:00+00:00",
-    "end": "2027-08-04 16:00:00+00:00"
-  },
-  "s00br1u7a498lur3quv761afg4@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-08-21 14:30:00+00:00",
-    "end": "2026-08-21 16:00:00+00:00"
-  },
-  "mu066e03bsdv541ov2ooac9s5c@google.com": {
-    "summary": "G11 Trening (G11)",
-    "start": "2026-09-08 14:30:00+00:00",
-    "end": "2026-09-08 15:50:00+00:00"
-  },
-  "e0a5gkuklto4m4olfu6nfkggio@google.com": {
-    "summary": "G12 - Trening (G12)",
-    "start": "2027-11-17 15:30:00+00:00",
-    "end": "2027-11-17 17:00:00+00:00"
-  },
-  "dtdv14gm4lvrujf0vp2s9aq6gc@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-11-18 15:30:00+00:00",
-    "end": "2027-11-18 17:00:00+00:00"
-  },
-  "hdo9hsn93f6tq3l6c3mbjjsnis@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-04-14 16:00:00+00:00",
-    "end": "2027-04-14 17:30:00+00:00"
-  },
-  "dqj5hhuiv05hqomqpli48p1624@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-03-02 15:30:00+00:00",
-    "end": "2027-03-02 17:00:00+00:00"
-  },
-  "7b4c00edqa4fvm7nnsclr7l5bs@google.com": {
-    "summary": "G11 Forsvar - Kontring (G11)",
-    "start": "2026-08-24 14:30:00+00:00",
-    "end": "2026-08-24 15:55:00+00:00"
-  },
-  "g4hksbhmqgv91bh3vaef6m5m88@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-05-18 14:30:00+00:00",
-    "end": "2027-05-18 16:00:00+00:00"
-  },
-  "hbce58uoq3eaomld5cna8kinhs@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-09-07 14:30:00+00:00",
-    "end": "2027-09-07 16:00:00+00:00"
-  },
-  "m9eqmvjigel29gag0fkt87k19o@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-08-28 10:00:00+00:00",
-    "end": "2027-08-28 11:30:00+00:00"
-  },
-  "049gtnjrnumbpm7dbv5tve13oc@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-10-13 14:30:00+00:00",
-    "end": "2027-10-13 16:00:00+00:00"
-  },
-  "30r28entfv05pcqlosdi00mm9k@google.com": {
-    "summary": "ANNERLEDESDAG (G12)",
-    "start": "2027-04-19 10:00:00+00:00",
-    "end": "2027-04-19 11:00:00+00:00"
-  },
-  "kle34ia51glf1foctsndk3s4ts@google.com": {
-    "summary": "P\u00c5SKEFERIE (G12)",
-    "start": "2027-03-28 10:00:00+00:00",
-    "end": "2027-03-28 11:00:00+00:00"
-  },
-  "pobjpjv83llls8764rripuohck@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-05-11 14:30:00+00:00",
-    "end": "2027-05-11 16:00:00+00:00"
-  },
-  "md86ls32vg2jomm8scgnq3t5j4@google.com": {
-    "summary": "G11 Forsvar - Kontring (G11)",
-    "start": "2026-11-13 15:30:00+00:00",
-    "end": "2026-11-13 16:55:00+00:00"
-  },
-  "m94qbf6rae41m408tgc87fk3fk@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-05-10 14:30:00+00:00",
-    "end": "2027-05-10 16:00:00+00:00"
-  },
-  "8l99t9h21nh1tmusnjkualssps@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-03-30 14:30:00+00:00",
-    "end": "2027-03-30 16:00:00+00:00"
-  },
-  "m23hrvnmp956pjjv6bjsedqbik@google.com": {
-    "summary": "G11 Kampforberedene  (G11)",
-    "start": "2026-08-28 14:30:00+00:00",
-    "end": "2026-08-28 15:45:00+00:00"
-  },
-  "d40pvt2p6dekrbbn35lglfhhk4@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-09-03 14:30:00+00:00",
-    "end": "2027-09-03 16:00:00+00:00"
-  },
-  "ides1f83vcn4moeqpj6q2dkra8@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-10-01 14:30:00+00:00",
-    "end": "2027-10-01 16:00:00+00:00"
-  },
-  "ehu9brt7iesj0vljdl7c9of5rc@google.com": {
-    "summary": "Holmlia (B) (G11)",
-    "start": "2026-09-05 11:00:00+00:00",
-    "end": "2026-09-05 12:10:00+00:00"
-  },
-  "ldeuo022d0nm4nr5e63b4gpv4o@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-10-13 14:30:00+00:00",
-    "end": "2026-10-13 15:40:00+00:00"
-  },
-  "hirsceb7tahom0cokomcaakmug@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-11-26 15:30:00+00:00",
-    "end": "2027-11-26 17:00:00+00:00"
-  },
-  "59m3nm8p4b6vfoo697uev53920@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-05-12 14:30:00+00:00",
-    "end": "2027-05-12 16:00:00+00:00"
-  },
-  "ti9ebdt25q4gkat529hfj4rg3s@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-10-19 14:30:00+00:00",
-    "end": "2026-10-19 15:50:00+00:00"
-  },
-  "eaqjpieam8u8nskfqcrpcp8icc@google.com": {
-    "summary": "ANNERLEDESDAG (G12)",
-    "start": "2027-06-02 10:00:00+00:00",
-    "end": "2027-06-02 11:00:00+00:00"
-  },
-  "eb559f6nortglq9d55f72g78k8@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-01-29 15:30:00+00:00",
-    "end": "2027-01-29 17:00:00+00:00"
-  },
-  "9fmagqoufpuevc5vvgvr3qe4jk@google.com": {
-    "summary": "Heming (b) (G11)",
-    "start": "2026-08-30 12:30:00+00:00",
-    "end": "2026-08-30 13:40:00+00:00"
-  },
-  "pe15abqoi36in1m9dnhib1457g@google.com": {
-    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
-    "start": "2027-08-09 13:45:00+00:00",
-    "end": "2027-08-09 14:45:00+00:00"
-  },
-  "92ahpntrdnludfsth9ma9l1dgo@google.com": {
-    "summary": "ANNERLEDESDAG (G12)",
-    "start": "2027-09-13 14:00:00+00:00",
-    "end": "2027-09-13 15:00:00+00:00"
-  },
-  "e9b5u68o5n8jlfk67upilsfv9c@google.com": {
-    "summary": "H\u00d8STFERIE (G12)",
-    "start": "2027-10-07 10:00:00+00:00",
-    "end": "2027-10-07 11:00:00+00:00"
-  },
-  "rrhk354qsdqp24s4ql1efb80gs@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-10-31 09:00:00+00:00",
-    "end": "2026-10-31 10:20:00+00:00"
-  },
-  "lno9sd67ddk6jdp07dgtq8bgf4@google.com": {
-    "summary": "Korsvoll (H) Treningskamp (G11)",
-    "start": "2026-11-07 11:00:00+00:00",
-    "end": "2026-11-07 12:00:00+00:00"
-  },
-  "38dd1145uk4lckr1k621rp3ld4@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-09-29 14:30:00+00:00",
-    "end": "2027-09-29 16:00:00+00:00"
-  },
-  "8q2fjkbdrde78nslufhqj47pos@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-05-19 14:30:00+00:00",
-    "end": "2027-05-19 16:00:00+00:00"
-  },
-  "68tlq7bpejj496jrubq5vicllg@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-04-16 14:30:00+00:00",
-    "end": "2027-04-16 16:00:00+00:00"
-  },
-  "pci872ghaujc01jmjibmedid10@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-07-24 08:00:00+00:00",
-    "end": "2027-07-24 09:30:00+00:00"
-  },
-  "mcl8gkp295hb3o5f7gv4clnrck@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-10-03 08:00:00+00:00",
-    "end": "2026-10-03 09:00:00+00:00"
-  },
-  "4q6htpplr1ducc1ilq08ie6amo@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-03-03 15:30:00+00:00",
-    "end": "2027-03-03 17:00:00+00:00"
-  },
-  "jn0di32i8gq2thdc6g3bm7r090@google.com": {
-    "summary": "G12 - Trening  (G12)",
-    "start": "2027-03-01 15:30:00+00:00",
-    "end": "2027-03-01 17:00:00+00:00"
-  },
-  "cvv937ccbs592ng2uhudgea9ro@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-03-10 15:30:00+00:00",
-    "end": "2027-03-10 17:00:00+00:00"
-  },
-  "74d4o09qvmq1lrjol032ejv5ms@google.com": {
-    "summary": "G11 Forsvar - Kontring (G11)",
-    "start": "2026-09-14 14:30:00+00:00",
-    "end": "2026-09-14 15:40:00+00:00"
-  },
-  "4ge8sk8ueboeosa2lvavjb7rr4@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-05-21 14:30:00+00:00",
-    "end": "2027-05-21 16:00:00+00:00"
-  },
-  "3h0csf7rpv9rci2c40tchcm7q8@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-10-27 14:30:00+00:00",
-    "end": "2027-10-27 16:00:00+00:00"
-  },
-  "krb11l51614jcv3kd8e8hn6nqg@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-03-09 15:30:00+00:00",
-    "end": "2027-03-09 17:00:00+00:00"
-  },
-  "85bt6t8muldcjqr8tij0g57ohs@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-04-17 10:00:00+00:00",
-    "end": "2027-04-17 11:30:00+00:00"
+    "start": "2027-08-06 14:00:00+00:00",
+    "end": "2027-08-06 15:00:00+00:00"
   },
   "doe3hk3o49nhj4n0d6tejjhpq4@google.com": {
     "summary": "G12 Angrep - Gjenvinning (G12)",
     "start": "2027-04-20 14:30:00+00:00",
     "end": "2027-04-20 16:00:00+00:00"
   },
-  "9m6t74rklmiq6i5r8dokn571d4@google.com": {
-    "summary": "Haugerud G12 (b)",
-    "start": "2026-08-22 13:00:00+00:00",
-    "end": "2026-08-22 14:00:00+00:00"
+  "049h5vdmf17tfudpu1nmm4klk8@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-01-08 15:30:00+00:00",
+    "end": "2027-01-08 17:00:00+00:00"
   },
-  "6n5gmv3is843keost83qctogs8@google.com": {
-    "summary": "G11 Forsvar - Kontring (G11)",
-    "start": "2026-10-20 14:30:00+00:00",
-    "end": "2026-10-20 15:50:00+00:00"
+  "8dgtgrlih5h3ba0aoqgljb5otg@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-04-02 14:30:00+00:00",
+    "end": "2027-04-02 16:00:00+00:00"
   },
-  "atfffukshssnmnkcs95bl2lbm8@google.com": {
+  "anchif24e8v8bak9ssci3nq0kc@google.com": {
     "summary": "Treningskamp (G12)",
-    "start": "2027-12-04 11:00:00+00:00",
-    "end": "2027-12-04 12:30:00+00:00"
+    "start": "2027-01-17 11:00:00+00:00",
+    "end": "2027-01-17 12:30:00+00:00"
   },
-  "mpdeh57gfm6d9gl4am1s1rboi8@google.com": {
+  "us2quqittn7orue8kl2pg8g0f0@google.com": {
+    "summary": "G11 Trening (G11)",
+    "start": "2026-11-16 15:30:00+00:00",
+    "end": "2026-11-16 16:57:00+00:00"
+  },
+  "et5a0ulugq3nb3hsab8fs49kv4@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-09-22 17:00:00+00:00",
+    "end": "2027-09-22 18:30:00+00:00"
+  },
+  "qmjftapchariuc8vluo1isopno@google.com": {
     "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-12-07 15:30:00+00:00",
-    "end": "2027-12-07 16:30:00+00:00"
+    "start": "2027-01-26 15:30:00+00:00",
+    "end": "2027-01-26 17:00:00+00:00"
+  },
+  "gegnggj5dr7bfh34v8o92f157g@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-04-09 14:30:00+00:00",
+    "end": "2027-04-09 16:00:00+00:00"
+  },
+  "j7iutmmf5pqlnlvmslj6d038qc@google.com": {
+    "summary": "G11 Forsvar - Kontring (G11)",
+    "start": "2026-10-16 14:30:00+00:00",
+    "end": "2026-10-16 16:00:00+00:00"
+  },
+  "tvuesbsr392i2pj53acpg1qajo@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-03-13 09:00:00+00:00",
+    "end": "2027-03-13 10:30:00+00:00"
+  },
+  "ndq0tngfjntrcfrv9hn1vqjjg4@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-09-13 14:30:00+00:00",
+    "end": "2027-09-13 16:00:00+00:00"
+  },
+  "itghlf8j7f95qb694h36a6tn28@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-12-03 15:30:00+00:00",
+    "end": "2027-12-03 17:00:00+00:00"
+  },
+  "nmlmlgf12uqb68var31si1rurk@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-01-30 09:00:00+00:00",
+    "end": "2027-01-30 10:30:00+00:00"
+  },
+  "dlogr8l20fjn7ei4brfhahr72s@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-04-26 14:30:00+00:00",
+    "end": "2027-04-26 16:00:00+00:00"
+  },
+  "bh88f65bi1vte5ek5i5cg2ok54@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-10-30 10:00:00+00:00",
+    "end": "2027-10-30 11:30:00+00:00"
+  },
+  "nvusd5kjiam2stomi9v84ulpsk@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-08-25 14:30:00+00:00",
+    "end": "2026-08-25 15:45:00+00:00"
+  },
+  "st4dtqbfdecoo6eu4s42pmlaag@google.com": {
+    "summary": "G11 Forsvar - Kontring (G11)",
+    "start": "2026-12-05 09:00:00+00:00",
+    "end": "2026-12-05 10:25:00+00:00"
+  },
+  "dnrjs84qa7q703ubu4r444mhfg@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-09-27 14:30:00+00:00",
+    "end": "2027-09-27 16:00:00+00:00"
+  },
+  "0jjb7ag1icb439j9jcbe37hqe0@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-02-20 09:00:00+00:00",
+    "end": "2027-02-20 10:30:00+00:00"
   },
   "ahodi212hj2vg3ldugp0vl4atc@google.com": {
     "summary": "HEMING (H) (G11)",
     "start": "2026-09-06 14:20:00+00:00",
     "end": "2026-09-06 15:30:00+00:00"
   },
-  "kvu3ltltl1sbld3d4j7hclua2s@google.com": {
-    "summary": "? (G11)",
-    "start": "2026-09-13 13:00:00+00:00",
-    "end": "2026-09-13 13:25:00+00:00"
+  "kkfdarfcpjc7imr0rqddnsrahk@google.com": {
+    "summary": "Kjels\u00e5s bl\u00e5 (h) (G11)",
+    "start": "2026-08-19 17:10:00+00:00",
+    "end": "2026-08-19 18:20:00+00:00"
+  },
+  "lv0t6vbp99r78kdd89jr32ur1s@google.com": {
+    "summary": "G11 Forsvar - Kontring (G11)",
+    "start": "2026-11-03 15:30:00+00:00",
+    "end": "2026-11-03 16:55:00+00:00"
+  },
+  "0bgerd0plm4on2gqpr2r563q20@google.com": {
+    "summary": "H\u00d8STFERIE (G12)",
+    "start": "2027-02-26 11:00:00+00:00",
+    "end": "2027-02-26 12:00:00+00:00"
+  },
+  "sjuf00f55cn1ioiutnbribjmnk@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-08-30 14:30:00+00:00",
+    "end": "2027-08-30 16:00:00+00:00"
+  },
+  "rj2gtkmc6bqnku5j9ghu32lp6s@google.com": {
+    "summary": "P\u00c5SKEFERIE (G12)",
+    "start": "2027-03-24 11:00:00+00:00",
+    "end": "2027-03-24 12:00:00+00:00"
+  },
+  "kkl6d2lot12dco94gtkvfgeufo@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-01-22 15:30:00+00:00",
+    "end": "2027-01-22 17:00:00+00:00"
+  },
+  "mcl8gkp295hb3o5f7gv4clnrck@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-10-03 08:00:00+00:00",
+    "end": "2026-10-03 09:00:00+00:00"
+  },
+  "3l4oplqdno3273i78tvh1fu174@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-01-12 15:30:00+00:00",
+    "end": "2027-01-12 17:00:00+00:00"
+  },
+  "gvdejtvgb2qi2u1veodnes51a0@google.com": {
+    "summary": "FUTURE ELITE CUP (G12)",
+    "start": "2027-05-30 07:00:00+00:00",
+    "end": "2027-05-30 08:30:00+00:00"
+  },
+  "e5ena21mt8igj3oknscp6u8mnc@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-10-12 14:30:00+00:00",
+    "end": "2027-10-12 15:30:00+00:00"
+  },
+  "uigmhhsmh1f00ssfeh71bnu364@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-11-28 09:00:00+00:00",
+    "end": "2026-11-28 10:00:00+00:00"
+  },
+  "7b4c00edqa4fvm7nnsclr7l5bs@google.com": {
+    "summary": "G11 Forsvar - Kontring (G11)",
+    "start": "2026-08-24 14:30:00+00:00",
+    "end": "2026-08-24 15:55:00+00:00"
+  },
+  "kaipi76b3b62baapjqqkmufrco@google.com": {
+    "summary": "G11 Trening (G11)",
+    "start": "2026-09-18 14:30:00+00:00",
+    "end": "2026-09-18 15:40:00+00:00"
+  },
+  "27cu2bqod0imcjha6qgobpn7c4@google.com": {
+    "summary": "G12 - Trening  (G12)",
+    "start": "2027-03-29 14:30:00+00:00",
+    "end": "2027-03-29 16:00:00+00:00"
+  },
+  "e9b5u68o5n8jlfk67upilsfv9c@google.com": {
+    "summary": "H\u00d8STFERIE (G12)",
+    "start": "2027-10-07 10:00:00+00:00",
+    "end": "2027-10-07 11:00:00+00:00"
+  },
+  "uriootkdkj30ltbsoh0cd2jdp8@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-01-06 15:30:00+00:00",
+    "end": "2027-01-06 17:00:00+00:00"
+  },
+  "0r3fs9g1lq7esacis454po4978@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-04-27 14:30:00+00:00",
+    "end": "2027-04-27 16:00:00+00:00"
+  },
+  "7rq0qhcq1krss6nvgm6mvhtrb8@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-04-30 14:30:00+00:00",
+    "end": "2027-04-30 16:00:00+00:00"
+  },
+  "cvv937ccbs592ng2uhudgea9ro@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-03-10 15:30:00+00:00",
+    "end": "2027-03-10 17:00:00+00:00"
+  },
+  "jur625npjtgipsu2o8at8ern9k@google.com": {
+    "summary": "Veitvet (B) (G11)",
+    "start": "2026-09-05 07:40:00+00:00",
+    "end": "2026-09-05 08:50:00+00:00"
+  },
+  "pci872ghaujc01jmjibmedid10@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-07-24 08:00:00+00:00",
+    "end": "2027-07-24 09:30:00+00:00"
+  },
+  "mpdeh57gfm6d9gl4am1s1rboi8@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-12-07 15:30:00+00:00",
+    "end": "2027-12-07 16:30:00+00:00"
+  },
+  "3ja0lgjuqgn7j61lor7icrerog@google.com": {
+    "summary": "Treningskamp (G12)",
+    "start": "2027-02-21 11:00:00+00:00",
+    "end": "2027-02-21 12:30:00+00:00"
+  },
+  "mjoj3k02pv3glhk7mtsafj7gio@google.com": {
+    "summary": "ELITETILTAK (G12)",
+    "start": "2027-08-14 10:00:00+00:00",
+    "end": "2027-08-14 11:30:00+00:00"
+  },
+  "0hokmca1iu7h27h7uqvcp10v6g@google.com": {
+    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
+    "start": "2027-09-20 13:45:00+00:00",
+    "end": "2027-09-20 14:45:00+00:00"
+  },
+  "atfffukshssnmnkcs95bl2lbm8@google.com": {
+    "summary": "Treningskamp (G12)",
+    "start": "2027-12-04 11:00:00+00:00",
+    "end": "2027-12-04 12:30:00+00:00"
+  },
+  "dnkp5p8q0kdq0kdl007he68078@google.com": {
+    "summary": "KNIKSEN CUP (G12)",
+    "start": "2027-11-13 11:00:00+00:00",
+    "end": "2027-11-13 12:30:00+00:00"
+  },
+  "08oispl8n9hkfct2m5rbne628k@google.com": {
+    "summary": "G11 Trening (G11)",
+    "start": "2026-10-26 15:30:00+00:00",
+    "end": "2026-10-26 16:50:00+00:00"
+  },
+  "85bt6t8muldcjqr8tij0g57ohs@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-04-17 10:00:00+00:00",
+    "end": "2027-04-17 11:30:00+00:00"
+  },
+  "vuojgnm0us06fr3ndcdmlqu9rk@google.com": {
+    "summary": "AUDI CUP (G12)",
+    "start": "2027-07-31 10:00:00+00:00",
+    "end": "2027-07-31 11:30:00+00:00"
+  },
+  "ctf0g0s9erva16jfv6h7iu6o94@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-12-08 15:30:00+00:00",
+    "end": "2027-12-08 17:00:00+00:00"
+  },
+  "la4ld8d1ie5ge1ftlunfi5d7cc@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-08-13 14:30:00+00:00",
+    "end": "2027-08-13 16:00:00+00:00"
+  },
+  "h4ivt2147r3idm2lne0f1gkmmg@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-01-27 15:30:00+00:00",
+    "end": "2027-01-27 17:00:00+00:00"
+  },
+  "ti9ebdt25q4gkat529hfj4rg3s@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-10-19 14:30:00+00:00",
+    "end": "2026-10-19 15:50:00+00:00"
+  },
+  "2oqk2c8d94anpc4mvs14ncmpo0@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-02-12 15:30:00+00:00",
+    "end": "2027-02-12 17:00:00+00:00"
+  },
+  "6n5gmv3is843keost83qctogs8@google.com": {
+    "summary": "G11 Forsvar - Kontring (G11)",
+    "start": "2026-10-20 14:30:00+00:00",
+    "end": "2026-10-20 15:50:00+00:00"
   },
   "l8f25tr2f7mrr4456qrqsqh79s@google.com": {
     "summary": "G12 Angrep - Gjenvinning (G12)",
     "start": "2027-07-19 14:30:00+00:00",
     "end": "2027-07-19 16:00:00+00:00"
   },
+  "7fr1urju5urtdb6sb6ks3obi8k@google.com": {
+    "summary": "G12 - Trening (G12)",
+    "start": "2027-11-29 15:30:00+00:00",
+    "end": "2027-11-29 17:00:00+00:00"
+  },
+  "rkdnhn0ekepvuaqs8kko2tg2ak@google.com": {
+    "summary": "HOLMEN (B) (G11)",
+    "start": "2026-09-13 12:00:00+00:00",
+    "end": "2026-09-13 20:20:00+00:00"
+  },
+  "hirsceb7tahom0cokomcaakmug@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-11-26 15:30:00+00:00",
+    "end": "2027-11-26 17:00:00+00:00"
+  },
+  "3knsp4hkiesct932jir0u9r7co@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-09-01 14:30:00+00:00",
+    "end": "2027-09-01 16:00:00+00:00"
+  },
+  "g0nsturb7mrjvdivpdclptrbj0@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-02-02 15:30:00+00:00",
+    "end": "2027-02-02 17:00:00+00:00"
+  },
+  "0ro4hdi6v3i6t0amjt3frtod2o@google.com": {
+    "summary": "H\u00d8STFERIE (G12)",
+    "start": "2027-02-23 11:00:00+00:00",
+    "end": "2027-02-23 12:00:00+00:00"
+  },
+  "h5n2hpv8bneot9tmsjin8itq5k@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-09-21 14:30:00+00:00",
+    "end": "2027-09-21 16:00:00+00:00"
+  },
+  "4faj0kmp9mkam9mhgll8evr27k@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-09-25 14:30:00+00:00",
+    "end": "2026-09-25 15:30:00+00:00"
+  },
+  "tljfuhr633ar17t08d2jlr1qbg@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-08-26 14:30:00+00:00",
+    "end": "2026-08-26 15:55:00+00:00"
+  },
+  "trfnclgkkocjr78bhlfip197bk@google.com": {
+    "summary": "G12 - Trening  (G12)",
+    "start": "2027-02-15 15:30:00+00:00",
+    "end": "2027-02-15 17:00:00+00:00"
+  },
+  "mo1doneso9u013kklr8ruok314@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-09-01 14:30:00+00:00",
+    "end": "2026-09-01 15:45:00+00:00"
+  },
+  "92ahpntrdnludfsth9ma9l1dgo@google.com": {
+    "summary": "ANNERLEDESDAG (G12)",
+    "start": "2027-09-13 14:00:00+00:00",
+    "end": "2027-09-13 15:00:00+00:00"
+  },
+  "8q2fjkbdrde78nslufhqj47pos@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-05-19 14:30:00+00:00",
+    "end": "2027-05-19 16:00:00+00:00"
+  },
+  "l558pvagkohrudfk8k8gmv0k10@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-08-21 08:00:00+00:00",
+    "end": "2027-08-21 09:30:00+00:00"
+  },
+  "kkd6glnqu3i25ufl1rc63ejt9g@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-03-20 09:00:00+00:00",
+    "end": "2027-03-20 10:30:00+00:00"
+  },
+  "m9eqmvjigel29gag0fkt87k19o@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-08-28 10:00:00+00:00",
+    "end": "2027-08-28 11:30:00+00:00"
+  },
+  "dqj5hhuiv05hqomqpli48p1624@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-03-02 15:30:00+00:00",
+    "end": "2027-03-02 17:00:00+00:00"
+  },
+  "0k4gpvrv2crf4up5hh5unj1s48@google.com": {
+    "summary": "R\u00f8a(h) (G11)",
+    "start": "2026-09-09 17:10:00+00:00",
+    "end": "2026-09-09 18:20:00+00:00"
+  },
+  "ct2oe036gi1rjjq2m97b4ubbck@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-04-13 14:30:00+00:00",
+    "end": "2027-04-13 16:00:00+00:00"
+  },
+  "m94qbf6rae41m408tgc87fk3fk@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-05-10 14:30:00+00:00",
+    "end": "2027-05-10 16:00:00+00:00"
+  },
+  "omqaqnv54arp0g2ogs8appmijc@google.com": {
+    "summary": "G11 Trening (G11)",
+    "start": "2026-10-06 14:30:00+00:00",
+    "end": "2026-10-06 15:50:00+00:00"
+  },
+  "ifm9uj6o1kmdcr35v8jcmjr8rs@google.com": {
+    "summary": "G11 Trening (G11)",
+    "start": "2026-12-07 15:30:00+00:00",
+    "end": "2026-12-07 17:00:00+00:00"
+  },
+  "2vb0qkshm35a5j6f1sannupr18@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-08-27 14:30:00+00:00",
+    "end": "2027-08-27 16:00:00+00:00"
+  },
+  "a5v7o20qn46vrfrcksn3v07ldk@google.com": {
+    "summary": "G11 Trening (G11)",
+    "start": "2026-11-09 15:30:00+00:00",
+    "end": "2026-11-09 16:55:00+00:00"
+  },
+  "j0dhn84mh61jnq8du2ptjtqmh4@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-12-08 15:30:00+00:00",
+    "end": "2026-12-08 16:50:00+00:00"
+  },
+  "3e6e36bf3alr6nj2potqgk5u24@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-06-05 08:00:00+00:00",
+    "end": "2027-06-05 09:30:00+00:00"
+  },
+  "6k10nla9s32tglt6tafu95dr9k@google.com": {
+    "summary": "Hammarby (G11)",
+    "start": "2026-11-21 16:45:00+00:00",
+    "end": "2026-11-21 17:45:00+00:00"
+  },
+  "pi4evbdlkhn34jthvc3btdojok@google.com": {
+    "summary": "G12 - Trening (G12)",
+    "start": "2027-11-22 15:30:00+00:00",
+    "end": "2027-11-22 17:00:00+00:00"
+  },
+  "5879sg7oletvo4fsefrj25fj3g@google.com": {
+    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
+    "start": "2027-04-26 13:45:00+00:00",
+    "end": "2027-04-26 14:45:00+00:00"
+  },
+  "bj50i6ae3k6f3pl5sc76jlk514@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-08-10 14:30:00+00:00",
+    "end": "2027-08-10 16:00:00+00:00"
+  },
+  "ua8am8nsleqm9n1i55607mjlgs@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-08-04 14:30:00+00:00",
+    "end": "2027-08-04 16:00:00+00:00"
+  },
+  "smb5q8hb9ptcj88cu89tbbja70@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-09-15 14:30:00+00:00",
+    "end": "2027-09-15 16:00:00+00:00"
+  },
+  "qgnjfmp3f5bcfsricuf2uaug8s@google.com": {
+    "summary": "ANNERLEDESDAG (G12)",
+    "start": "2027-02-12 15:30:00+00:00",
+    "end": "2027-02-12 16:30:00+00:00"
+  },
+  "3l73524lm8resuul9ab2750ubc@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-06-09 17:00:00+00:00",
+    "end": "2027-06-09 18:30:00+00:00"
+  },
+  "atj2p8jf4rb36mcb8q7i71ctss@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-05-25 14:30:00+00:00",
+    "end": "2027-05-25 16:00:00+00:00"
+  },
+  "fbob1udrjhcj87g73nchs3qfv8@google.com": {
+    "summary": "P\u00c5SKEFERIE (G12)",
+    "start": "2027-03-27 11:00:00+00:00",
+    "end": "2027-03-27 12:00:00+00:00"
+  },
+  "5l072enh7uj41fom0tbpnn76fs@google.com": {
+    "summary": "G12 - Trening  (G12)",
+    "start": "2027-04-05 14:30:00+00:00",
+    "end": "2027-04-05 16:00:00+00:00"
+  },
+  "1cehc6ignimg03m6leh38jpbb8@google.com": {
+    "summary": "Spillersamtale ",
+    "start": "2026-12-07 14:15:00+00:00",
+    "end": "2026-12-07 15:15:00+00:00"
+  },
   "4luadetdmhktsvpp7vnl0dbfqs@google.com": {
     "summary": "G12 Angrep - Gjenvinning (G12)",
     "start": "2027-06-04 14:30:00+00:00",
     "end": "2027-06-04 16:00:00+00:00"
   },
-  "gr3d0mqrprpo2u9oe5rfqmj88c@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-05-15 10:00:00+00:00",
-    "end": "2027-05-15 11:30:00+00:00"
-  },
-  "mq0mo1lqi9f39c1gghalvgapbc@google.com": {
+  "049gtnjrnumbpm7dbv5tve13oc@google.com": {
     "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-02-10 15:30:00+00:00",
-    "end": "2027-02-10 17:00:00+00:00"
+    "start": "2027-10-13 14:30:00+00:00",
+    "end": "2027-10-13 16:00:00+00:00"
+  },
+  "pe15abqoi36in1m9dnhib1457g@google.com": {
+    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
+    "start": "2027-08-09 13:45:00+00:00",
+    "end": "2027-08-09 14:45:00+00:00"
+  },
+  "lhtr3m1vuaq8465qi3k68l34mo@google.com": {
+    "summary": "G11 Trening (G11)",
+    "start": "2026-11-30 15:30:00+00:00",
+    "end": "2026-11-30 16:58:00+00:00"
+  },
+  "o872qavkbi86slge57366l9o74@google.com": {
+    "summary": "H\u00d8STFERIE (G12)",
+    "start": "2027-02-25 11:00:00+00:00",
+    "end": "2027-02-25 12:00:00+00:00"
+  },
+  "uuh5fibjsmng0eq0ekjc6hccj8@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-09-28 14:30:00+00:00",
+    "end": "2027-09-28 16:00:00+00:00"
+  },
+  "2nl5ba8745resfit1fd3680vro@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-01-16 09:00:00+00:00",
+    "end": "2027-01-16 10:30:00+00:00"
+  },
+  "93vg0r23r3epkqeeelp3j4kdq8@google.com": {
+    "summary": "H\u00d8STFERIE (G12)",
+    "start": "2027-10-06 10:00:00+00:00",
+    "end": "2027-10-06 11:00:00+00:00"
+  },
+  "89pikls7jrkr1qdt7rird4d0ns@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-10-12 14:30:00+00:00",
+    "end": "2026-10-12 15:55:00+00:00"
+  },
+  "eb559f6nortglq9d55f72g78k8@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-01-29 15:30:00+00:00",
+    "end": "2027-01-29 17:00:00+00:00"
+  },
+  "gm66p449ihjfhifcmp2ueevfog@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-02-17 15:30:00+00:00",
+    "end": "2027-02-17 17:00:00+00:00"
+  },
+  "f1cu5frul29fk3odntfpdipr6s@google.com": {
+    "summary": "G11 Forsvar - Kontring (G11)",
+    "start": "2026-10-30 15:30:00+00:00",
+    "end": "2026-10-30 16:55:00+00:00"
+  },
+  "8glqg4nevpvfvifiblhfcgg924@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-05-26 14:30:00+00:00",
+    "end": "2027-05-26 16:00:00+00:00"
+  },
+  "f1o63qu7vf4rfgcsb33caos5lo@google.com": {
+    "summary": "STJERNE CUP (G11)",
+    "start": "2026-09-06 06:00:00+00:00",
+    "end": "2026-09-06 07:10:00+00:00"
+  },
+  "j3t0s7cm73hfclu8k726ukfg1o@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-05-14 14:30:00+00:00",
+    "end": "2027-05-14 16:00:00+00:00"
+  },
+  "lmo7hvhus02mork3nvmddigv7c@google.com": {
+    "summary": "TNN (H) (G11)",
+    "start": "2026-09-06 11:50:00+00:00",
+    "end": "2026-09-06 13:00:00+00:00"
+  },
+  "hsg8p06svib80n6rnkcgumkv30@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-09-18 10:00:00+00:00",
+    "end": "2027-09-18 11:30:00+00:00"
+  },
+  "pegus55qp9hca2trn3ia4f38hc@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-11-06 15:30:00+00:00",
+    "end": "2026-11-06 16:55:00+00:00"
+  },
+  "icmpun40qia20tv1tj58g153l4@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-11-23 15:30:00+00:00",
+    "end": "2027-11-23 16:30:00+00:00"
   },
   "5hfmsfmostknbbfir3sgt5mv9k@google.com": {
     "summary": "G12 Angrep - Gjenvinning (G12)",
     "start": "2027-06-14 14:30:00+00:00",
     "end": "2027-06-14 16:00:00+00:00"
   },
+  "4q6htpplr1ducc1ilq08ie6amo@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-03-03 15:30:00+00:00",
+    "end": "2027-03-03 17:00:00+00:00"
+  },
+  "rojmpblj0gtc90r2nbro9hvdj8@google.com": {
+    "summary": "FFK (h) (G12)",
+    "start": "2027-01-24 11:00:00+00:00",
+    "end": "2027-01-24 12:30:00+00:00"
+  },
+  "242kug64ck3oddk7erfa8tp46o@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-05-01 10:00:00+00:00",
+    "end": "2027-05-01 11:30:00+00:00"
+  },
+  "6fo8dp6rlt800msdsfg59l0ldg@google.com": {
+    "summary": "FUTURE ELITE CUP (G12)",
+    "start": "2027-05-28 07:00:00+00:00",
+    "end": "2027-05-28 08:30:00+00:00"
+  },
+  "rgqhcbe4rmsnjfpteao2lp03ms@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-08-31 14:30:00+00:00",
+    "end": "2027-08-31 16:00:00+00:00"
+  },
+  "49ukuc1tgtdavks9g9qmomdqjk@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-09-14 14:30:00+00:00",
+    "end": "2027-09-14 16:00:00+00:00"
+  },
+  "p4l4tupgv66v5pu4630j23o82g@google.com": {
+    "summary": "H\u00f8ydem\u00e5ling (G11)",
+    "start": "2026-12-07 15:00:00+00:00",
+    "end": "2026-12-07 16:00:00+00:00"
+  },
+  "ovsq130pns6r421kq0f6kslnf4@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-09-06 14:30:00+00:00",
+    "end": "2027-09-06 16:00:00+00:00"
+  },
+  "krb11l51614jcv3kd8e8hn6nqg@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-03-09 15:30:00+00:00",
+    "end": "2027-03-09 17:00:00+00:00"
+  },
+  "17rmta8ramh4sgs08046htqkdg@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-01-19 15:30:00+00:00",
+    "end": "2027-01-19 17:00:00+00:00"
+  },
+  "4l659p1actmicdai71q1r0i63c@google.com": {
+    "summary": "P\u00c5SKEFERIE (G12)",
+    "start": "2027-03-22 11:00:00+00:00",
+    "end": "2027-03-22 12:00:00+00:00"
+  },
+  "hdo9hsn93f6tq3l6c3mbjjsnis@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-04-14 16:00:00+00:00",
+    "end": "2027-04-14 17:30:00+00:00"
+  },
+  "mu066e03bsdv541ov2ooac9s5c@google.com": {
+    "summary": "G11 Trening (G11)",
+    "start": "2026-09-08 14:30:00+00:00",
+    "end": "2026-09-08 15:50:00+00:00"
+  },
+  "kvu3ltltl1sbld3d4j7hclua2s@google.com": {
+    "summary": "? (G11)",
+    "start": "2026-09-13 13:00:00+00:00",
+    "end": "2026-09-13 13:25:00+00:00"
+  },
+  "o0m54civph2oe6t0rr73eltntc@google.com": {
+    "summary": "FORTUNA (H) (G11)",
+    "start": "2026-09-06 06:00:00+00:00",
+    "end": "2026-09-06 07:10:00+00:00"
+  },
+  "mq100tnmelnlo0o5trecs162ls@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-02-16 15:30:00+00:00",
+    "end": "2027-02-16 17:00:00+00:00"
+  },
+  "mf8efck62u3undpssdq3qfg9eg@google.com": {
+    "summary": "FUTURE ELITE CUP (G12)",
+    "start": "2027-05-29 07:00:00+00:00",
+    "end": "2027-05-29 08:30:00+00:00"
+  },
+  "b76ofbp3j1a5194vu3d54op02g@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-10-16 10:00:00+00:00",
+    "end": "2027-10-16 11:30:00+00:00"
+  },
+  "is16t606mgmdlkaupkmmiusqvg@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-10-05 14:30:00+00:00",
+    "end": "2026-10-05 15:30:00+00:00"
+  },
+  "v4g84r2kf1og74no2qj3k5k8mo@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-10-19 14:30:00+00:00",
+    "end": "2027-10-19 15:30:00+00:00"
+  },
+  "kcn7ot3dlltp72vrqv5uorlol8@google.com": {
+    "summary": "ANNERLEDESDAG (G12)",
+    "start": "2027-11-05 15:00:00+00:00",
+    "end": "2027-11-05 16:00:00+00:00"
+  },
+  "8l99t9h21nh1tmusnjkualssps@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-03-30 14:30:00+00:00",
+    "end": "2027-03-30 16:00:00+00:00"
+  },
+  "26c0botsvi5eusljjjv65ap3n4@google.com": {
+    "summary": "P\u00c5SKEFERIE (G12)",
+    "start": "2027-03-23 11:00:00+00:00",
+    "end": "2027-03-23 12:00:00+00:00"
+  },
+  "91ep0l0ttnpd8360qfhq3kv8sg@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-10-09 14:30:00+00:00",
+    "end": "2026-10-09 15:55:00+00:00"
+  },
+  "nubikrejdbdls6paqi4h48v7t8@google.com": {
+    "summary": "Treningskamp (G12)",
+    "start": "2027-03-21 11:00:00+00:00",
+    "end": "2027-03-21 12:30:00+00:00"
+  },
+  "jcocdl9a2fp7kto4k0eloau4l4@google.com": {
+    "summary": "KNIKSEN CUP (G12)",
+    "start": "2027-11-14 11:00:00+00:00",
+    "end": "2027-11-14 12:30:00+00:00"
+  },
+  "68tlq7bpejj496jrubq5vicllg@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-04-16 14:30:00+00:00",
+    "end": "2027-04-16 16:00:00+00:00"
+  },
+  "pfjh5nrbrh62tqknosdfjam7tg@google.com": {
+    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
+    "start": "2027-06-07 13:45:00+00:00",
+    "end": "2027-06-07 14:45:00+00:00"
+  },
+  "bpei92fn9b6nbkjng3ekp5dj8s@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-02-06 09:00:00+00:00",
+    "end": "2027-02-06 10:30:00+00:00"
+  },
+  "b3fjsgkdr7ie5k8um3peglgunk@google.com": {
+    "summary": "P\u00c5SKEFERIE (G12)",
+    "start": "2027-03-26 11:00:00+00:00",
+    "end": "2027-03-26 12:00:00+00:00"
+  },
+  "k1ij8rdrvcpk339hlgiruk4k5k@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-03-31 14:30:00+00:00",
+    "end": "2027-03-31 16:00:00+00:00"
+  },
+  "t2ue3bpq97t574idnhnqia45b4@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-05-05 14:30:00+00:00",
+    "end": "2027-05-05 16:00:00+00:00"
+  },
+  "73cvej6hlfgbnhsdgot3dskq3g@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-02-05 15:30:00+00:00",
+    "end": "2027-02-05 17:00:00+00:00"
+  },
+  "13p7pl5l3uvtqv6q9290rv584o@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-06-22 14:30:00+00:00",
+    "end": "2027-06-22 16:00:00+00:00"
+  },
+  "m9gc161jhgu8bakpvj0m9m75bk@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-06-18 14:30:00+00:00",
+    "end": "2027-06-18 16:00:00+00:00"
+  },
+  "5h858hv8juuglnu6pia60f7p14@google.com": {
+    "summary": "Ready(h) (G11)",
+    "start": "2026-10-14 17:10:00+00:00",
+    "end": "2026-10-14 18:20:00+00:00"
+  },
+  "4f9p3ukke976vu5lfe7ked807c@google.com": {
+    "summary": "G12 - Trening  (G12)",
+    "start": "2027-02-01 15:30:00+00:00",
+    "end": "2027-02-01 17:00:00+00:00"
+  },
+  "m23hrvnmp956pjjv6bjsedqbik@google.com": {
+    "summary": "G11 Kampforberedene  (G11)",
+    "start": "2026-08-28 14:30:00+00:00",
+    "end": "2026-08-28 15:45:00+00:00"
+  },
+  "1bdsa9lpg5327p4pda8u4pf8ks@google.com": {
+    "summary": "Treningskamp (G12)",
+    "start": "2027-06-26 10:00:00+00:00",
+    "end": "2027-06-26 11:30:00+00:00"
+  },
+  "j09ch0ec34aehihv9j1mmudp0c@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-11-05 15:30:00+00:00",
+    "end": "2027-11-05 17:00:00+00:00"
+  },
+  "mihvj7hn9v4eup74e3fthu0u1g@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-08-05 14:30:00+00:00",
+    "end": "2027-08-05 16:00:00+00:00"
+  },
+  "7padqvl4q7eprqeokpbjp15h9o@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-03-19 15:30:00+00:00",
+    "end": "2027-03-19 17:00:00+00:00"
+  },
+  "d40pvt2p6dekrbbn35lglfhhk4@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-09-03 14:30:00+00:00",
+    "end": "2027-09-03 16:00:00+00:00"
+  },
+  "umjve26gll9gf271t2tj4v4p54@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-07-27 14:30:00+00:00",
+    "end": "2027-07-27 16:00:00+00:00"
+  },
+  "5c41t9og92bj73ngt3unrtphn8@google.com": {
+    "summary": "G12 - Trening (G12)",
+    "start": "2027-12-06 15:30:00+00:00",
+    "end": "2027-12-06 17:00:00+00:00"
+  },
+  "3hj5gkdcc0lk8a8oalmqp4md00@google.com": {
+    "summary": "G12 - Trening (G12)",
+    "start": "2027-11-01 15:30:00+00:00",
+    "end": "2027-11-01 17:00:00+00:00"
+  },
+  "2hl978m118q86bvs6rjr437jco@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-07-28 14:30:00+00:00",
+    "end": "2027-07-28 16:00:00+00:00"
+  },
+  "fe6v5o1pf8bkurb8j4drmjodp4@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-02-09 15:30:00+00:00",
+    "end": "2027-02-09 17:00:00+00:00"
+  },
+  "4c7n0sfn0i3vkb9kktc61bkuno@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-02-03 15:30:00+00:00",
+    "end": "2027-02-03 17:00:00+00:00"
+  },
+  "v19f8iuc2hnub0j4e10iqdo4m0@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-04-21 14:30:00+00:00",
+    "end": "2027-04-21 16:00:00+00:00"
+  },
   "bomvppb09aub1vp1pv6mt0702s@google.com": {
     "summary": "G12 - Trening  (G12)",
     "start": "2027-02-08 15:30:00+00:00",
     "end": "2027-02-08 17:00:00+00:00"
   },
+  "4miai69pau66lq62vi6j31h2b8@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-04-06 14:30:00+00:00",
+    "end": "2027-04-06 16:00:00+00:00"
+  },
+  "u1353gl9slap6veshi5mst38dc@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-09-25 10:00:00+00:00",
+    "end": "2027-09-25 11:30:00+00:00"
+  },
+  "qlah2gflnu8i94d094ca8sakq4@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-10-20 14:30:00+00:00",
+    "end": "2027-10-20 16:00:00+00:00"
+  },
+  "vr3c26vjt59i9rg3ojbqee7jc8@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-06-12 10:00:00+00:00",
+    "end": "2027-06-12 11:30:00+00:00"
+  },
+  "vbm9781rbvqf8p6trukp5trujo@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-11-02 15:30:00+00:00",
+    "end": "2027-11-02 16:30:00+00:00"
+  },
+  "bi56llv6naah9q3k0n4bvguq48@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-04-03 08:00:00+00:00",
+    "end": "2027-04-03 09:30:00+00:00"
+  },
+  "6abjv01a9d1i731li42qgp3d24@google.com": {
+    "summary": "H\u00d8STFERIE (G12)",
+    "start": "2027-02-22 11:00:00+00:00",
+    "end": "2027-02-22 12:00:00+00:00"
+  },
+  "8tjme79jlnv9j72j3263dqo27s@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-05-07 14:30:00+00:00",
+    "end": "2027-05-07 16:00:00+00:00"
+  },
+  "58adlla3hhi89a5l4v1aihnmps@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-10-23 14:50:00+00:00",
+    "end": "2026-10-23 15:56:00+00:00"
+  },
+  "maobkkfgbes4g3baedtiu3oe98@google.com": {
+    "summary": "Treningskamp (G12)",
+    "start": "2027-07-25 10:00:00+00:00",
+    "end": "2027-07-25 11:30:00+00:00"
+  },
+  "bd664p776paollu8rcov3868h0@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-10-29 14:30:00+00:00",
+    "end": "2027-10-29 16:00:00+00:00"
+  },
+  "0b5lf25slmh6fb7dpsvbabpiag@google.com": {
+    "summary": "P\u00c5SKEFERIE (G12)",
+    "start": "2027-03-25 11:00:00+00:00",
+    "end": "2027-03-25 12:00:00+00:00"
+  },
+  "qdhad59r9jgmo6oiiicha0oohg@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-06-15 14:30:00+00:00",
+    "end": "2027-06-15 16:00:00+00:00"
+  },
+  "5spoalk9l5smno198aaaledo4g@google.com": {
+    "summary": "G11 Trening (G11)",
+    "start": "2026-11-19 15:30:00+00:00",
+    "end": "2026-11-19 16:55:00+00:00"
+  },
+  "0gbfvmmdver0cfbm50edmdfdgs@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-09-04 10:00:00+00:00",
+    "end": "2027-09-04 11:30:00+00:00"
+  },
+  "l43ekfcdmvr08cs8suirf4a77c@google.com": {
+    "summary": "Ullern (b) (G11)",
+    "start": "2026-09-15 17:10:00+00:00",
+    "end": "2026-09-15 18:20:00+00:00"
+  },
+  "eaqjpieam8u8nskfqcrpcp8icc@google.com": {
+    "summary": "ANNERLEDESDAG (G12)",
+    "start": "2027-06-02 10:00:00+00:00",
+    "end": "2027-06-02 11:00:00+00:00"
+  },
+  "dip6hm2jr52aqmp5qfa7pfpsj0@google.com": {
+    "summary": "Nordstrand (H) Treningskamp (G11)",
+    "start": "2026-11-01 11:00:00+00:00",
+    "end": "2026-11-01 12:10:00+00:00"
+  },
+  "pe9udg7th5g92na87k0t4g838k@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-10-22 14:30:00+00:00",
+    "end": "2027-10-22 16:00:00+00:00"
+  },
+  "5akbccrv74ootig7m8vp4b0av8@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-03-06 09:00:00+00:00",
+    "end": "2027-03-06 10:30:00+00:00"
+  },
+  "gr3d0mqrprpo2u9oe5rfqmj88c@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-05-15 10:00:00+00:00",
+    "end": "2027-05-15 11:30:00+00:00"
+  },
+  "k23utei3o8ek66kdd6urh8g4gc@google.com": {
+    "summary": "HEMING (B) (G11)",
+    "start": "2026-09-13 10:30:00+00:00",
+    "end": "2026-09-13 18:50:00+00:00"
+  },
+  "8vo86ld6vskv8vng0pmpkd8mds@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-01-09 09:00:00+00:00",
+    "end": "2027-01-09 10:30:00+00:00"
+  },
+  "4hsf16c3ecv4gk9ub40fdk1720@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-05-22 10:00:00+00:00",
+    "end": "2027-05-22 11:30:00+00:00"
+  },
+  "1jhsiigvr9qnhbonc8r0pfmkqo@google.com": {
+    "summary": "G12 - Trening (G12)",
+    "start": "2027-10-18 14:30:00+00:00",
+    "end": "2027-10-18 16:00:00+00:00"
+  },
+  "clpnl7de7f4h94p8fq2e1t92kk@google.com": {
+    "summary": "FC Oslo (h) (G11)",
+    "start": "2026-12-06 11:00:00+00:00",
+    "end": "2026-12-06 12:30:00+00:00"
+  },
+  "jn0di32i8gq2thdc6g3bm7r090@google.com": {
+    "summary": "G12 - Trening  (G12)",
+    "start": "2027-03-01 15:30:00+00:00",
+    "end": "2027-03-01 17:00:00+00:00"
+  },
+  "t0pa0gbg2na94av94116n179nk@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-09-17 14:30:00+00:00",
+    "end": "2027-09-17 16:00:00+00:00"
+  },
+  "72m4b27gqoh8pe2ca8uuh85rng@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-11-20 09:00:00+00:00",
+    "end": "2027-11-20 10:30:00+00:00"
+  },
+  "51jr8modfmvmbnkcs3c8nhqnns@google.com": {
+    "summary": "G11 Forsvar - Kontring (G11)",
+    "start": "2026-11-27 15:30:00+00:00",
+    "end": "2026-11-27 16:55:00+00:00"
+  },
+  "8l2bnolae02l31pvm4nkbdqrg0@google.com": {
+    "summary": "ELITETILTAK (G12)",
+    "start": "2027-04-10 10:00:00+00:00",
+    "end": "2027-04-10 11:30:00+00:00"
+  },
+  "nlgmsggiouuiic6nnf5m37qab0@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-09-08 14:30:00+00:00",
+    "end": "2027-09-08 16:00:00+00:00"
+  },
+  "hbce58uoq3eaomld5cna8kinhs@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-09-07 14:30:00+00:00",
+    "end": "2027-09-07 16:00:00+00:00"
+  },
+  "oakepdbijbmndhqs2telgrt2co@google.com": {
+    "summary": "G12 - Trening (G12)",
+    "start": "2027-11-08 15:30:00+00:00",
+    "end": "2027-11-08 17:00:00+00:00"
+  },
+  "tuqof9u8goktdfvc4vc3go5dm0@google.com": {
+    "summary": "Ballhentere OBOS Ligaen (G11)",
+    "start": "2026-10-25 16:00:00+00:00",
+    "end": "2026-10-25 17:00:00+00:00"
+  },
+  "s00br1u7a498lur3quv761afg4@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-08-21 14:30:00+00:00",
+    "end": "2026-08-21 16:00:00+00:00"
+  },
+  "dhls9kqbv0i4tci2c21k75ufh4@google.com": {
+    "summary": "G11 Forsvar - Kontring (G11)",
+    "start": "2026-09-22 14:30:00+00:00",
+    "end": "2026-09-22 15:45:00+00:00"
+  },
+  "38dd1145uk4lckr1k621rp3ld4@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-09-29 14:30:00+00:00",
+    "end": "2027-09-29 16:00:00+00:00"
+  },
+  "62n8uti6701k44ve1fqfb1jac8@google.com": {
+    "summary": "AIK (G11)",
+    "start": "2026-11-21 08:30:00+00:00",
+    "end": "2026-11-21 09:40:00+00:00"
+  },
+  "lmvq36qe98l7dtqslp7ce3spjo@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-09-20 14:30:00+00:00",
+    "end": "2027-09-20 16:00:00+00:00"
+  },
+  "05rv6g7ljr3h6runl2sji1h2lk@google.com": {
+    "summary": "AUDI CUP (G12)",
+    "start": "2027-08-01 10:00:00+00:00",
+    "end": "2027-08-01 11:30:00+00:00"
+  },
+  "nehvb21b18i2gmcodmk1346m9o@google.com": {
+    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
+    "start": "2027-01-19 14:45:00+00:00",
+    "end": "2027-01-19 15:45:00+00:00"
+  },
+  "5h738dslihk2s39ab147sb9s70@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-11-09 15:30:00+00:00",
+    "end": "2027-11-09 16:30:00+00:00"
+  },
+  "gv75854tim66vvr3at2kkpi290@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-07-20 14:30:00+00:00",
+    "end": "2027-07-20 16:00:00+00:00"
+  },
+  "q0c9gvq0km9ta5tngm6vs368nk@google.com": {
+    "summary": "G11 Trening (G11)",
+    "start": "2026-11-25 15:30:00+00:00",
+    "end": "2026-11-25 16:55:00+00:00"
+  },
+  "eqfkagsjq5bbl37cde71hr39rk@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-03-12 15:30:00+00:00",
+    "end": "2027-03-12 17:00:00+00:00"
+  },
+  "75ud6ud0h3tvdh1k57qv59kcv0@google.com": {
+    "summary": "Lyn (b) (G11)",
+    "start": "2026-09-02 17:10:00+00:00",
+    "end": "2026-09-02 18:20:00+00:00"
+  },
+  "bip3he56b9486nei13ks31eilo@google.com": {
+    "summary": "Skeid(b) (G11)",
+    "start": "2026-10-21 17:10:00+00:00",
+    "end": "2026-10-21 18:20:00+00:00"
+  },
+  "067migjdq99uc85qs39jkeedn4@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-10-15 14:30:00+00:00",
+    "end": "2027-10-15 16:00:00+00:00"
+  },
+  "29uhvp4i852l3tiifpjq6oeog4@google.com": {
+    "summary": "H\u00d8STFERIE (G12)",
+    "start": "2027-10-08 10:00:00+00:00",
+    "end": "2027-10-08 11:00:00+00:00"
+  },
+  "47b5gpfq3b1k4p0a9915rqeprk@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-10-26 14:30:00+00:00",
+    "end": "2027-10-26 15:30:00+00:00"
+  },
+  "dtdv14gm4lvrujf0vp2s9aq6gc@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-11-18 15:30:00+00:00",
+    "end": "2027-11-18 17:00:00+00:00"
+  },
+  "6bhi2jvd6thi7teple8qlpbqjg@google.com": {
+    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
+    "start": "2027-11-01 14:45:00+00:00",
+    "end": "2027-11-01 15:45:00+00:00"
+  },
+  "rrhk354qsdqp24s4ql1efb80gs@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-10-31 09:00:00+00:00",
+    "end": "2026-10-31 10:20:00+00:00"
+  },
+  "s9210bnhl3tc4o626ep2ipt5o8@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-06-16 14:30:00+00:00",
+    "end": "2027-06-16 16:00:00+00:00"
+  },
+  "ldeuo022d0nm4nr5e63b4gpv4o@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-10-13 14:30:00+00:00",
+    "end": "2026-10-13 15:40:00+00:00"
+  },
+  "58nqhdec6sogg4abfdo5m8ll3c@google.com": {
+    "summary": "G11 Trening (G11)",
+    "start": "2026-08-18 14:30:00+00:00",
+    "end": "2026-08-18 15:50:00+00:00"
+  },
+  "pobjpjv83llls8764rripuohck@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-05-11 14:30:00+00:00",
+    "end": "2027-05-11 16:00:00+00:00"
+  },
+  "h6rjo1g33c3q8ur17qvtnnkrdc@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-10-11 14:30:00+00:00",
+    "end": "2027-10-11 16:00:00+00:00"
+  },
+  "tiskd1e3rkgoqoloch8q8vqur8@google.com": {
+    "summary": "ELITETILTAK (G12)",
+    "start": "2027-04-11 10:00:00+00:00",
+    "end": "2027-04-11 11:30:00+00:00"
+  },
+  "ler0u1mg3qnc08eard1uia0cpc@google.com": {
+    "summary": "SESONGAVSLUTNING (G12)",
+    "start": "2027-12-08 17:00:00+00:00",
+    "end": "2027-12-08 18:00:00+00:00"
+  },
+  "g4hksbhmqgv91bh3vaef6m5m88@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-05-18 14:30:00+00:00",
+    "end": "2027-05-18 16:00:00+00:00"
+  },
+  "4ns0fj8iot8mps5hi0l2maqt2o@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-12-01 15:30:00+00:00",
+    "end": "2027-12-01 17:00:00+00:00"
+  },
+  "e0a5gkuklto4m4olfu6nfkggio@google.com": {
+    "summary": "G12 - Trening (G12)",
+    "start": "2027-11-17 15:30:00+00:00",
+    "end": "2027-11-17 17:00:00+00:00"
+  },
+  "7kqn0jchrba4vaoinstet5n7b0@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-11-24 15:30:00+00:00",
+    "end": "2027-11-24 17:00:00+00:00"
+  },
+  "i57cqr7sqaccgjk3f0sd7bp9cc@google.com": {
+    "summary": "Snar\u00f8ya (h) (G11)",
+    "start": "2026-11-18 18:15:00+00:00",
+    "end": "2026-11-18 19:15:00+00:00"
+  },
+  "kle34ia51glf1foctsndk3s4ts@google.com": {
+    "summary": "P\u00c5SKEFERIE (G12)",
+    "start": "2027-03-28 10:00:00+00:00",
+    "end": "2027-03-28 11:00:00+00:00"
+  },
+  "tprcigi95nu76jes8l049ln8mg@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-04-23 14:30:00+00:00",
+    "end": "2027-04-23 16:00:00+00:00"
+  },
+  "ltb5la2rt2c9onunkgq8v4bf80@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-06-08 14:30:00+00:00",
+    "end": "2027-06-08 16:00:00+00:00"
+  },
+  "7j01qr9lfhami2g2ssri4sup5o@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-05-27 14:30:00+00:00",
+    "end": "2027-05-27 16:00:00+00:00"
+  },
+  "tt1buashe6skck8b1omh6i7ru4@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-05-03 14:30:00+00:00",
+    "end": "2027-05-03 16:00:00+00:00"
+  },
+  "c60i3knc6v6g6p8gbdtc5kpips@google.com": {
+    "summary": "Ballhentere OBOS LIGAEN (G11)",
+    "start": "2026-10-11 15:00:00+00:00",
+    "end": "2026-10-11 16:00:00+00:00"
+  },
+  "srf9vblqvudi86n9hjf2j8dl9c@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-08-25 14:30:00+00:00",
+    "end": "2027-08-25 16:00:00+00:00"
+  },
+  "i7ookt23crtapblbgckfrim6h8@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-09-10 14:30:00+00:00",
+    "end": "2027-09-10 16:00:00+00:00"
+  },
+  "or9tmp2oefb8866lc0rn6m4mhk@google.com": {
+    "summary": "Buvik IL (B) (G11)",
+    "start": "2026-09-05 14:20:00+00:00",
+    "end": "2026-09-05 15:30:00+00:00"
+  },
+  "84an0bjou6a9v745q79lm6s8bk@google.com": {
+    "summary": "Korsvoll (h) (G11)",
+    "start": "2026-09-23 17:10:00+00:00",
+    "end": "2026-09-23 18:20:00+00:00"
+  },
+  "lsikd52kq7eo368vmmcpkdgpa4@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-09-11 10:00:00+00:00",
+    "end": "2027-09-11 11:30:00+00:00"
+  },
+  "i5mk50kmpppvhdk6uo735fc3hk@google.com": {
+    "summary": "Heming(b) (G11)",
+    "start": "2026-10-07 17:10:00+00:00",
+    "end": "2026-10-07 18:20:00+00:00"
+  },
+  "rbf2ot7nsdnjue54fs6or4nf5o@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-06-21 14:30:00+00:00",
+    "end": "2027-06-21 16:00:00+00:00"
+  },
+  "gdcth2fo4884goe9gst79j7sa4@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-04-28 14:30:00+00:00",
+    "end": "2027-04-28 16:00:00+00:00"
+  },
+  "f3bmdg0n5p5ghme0fcqhrin4kg@google.com": {
+    "summary": "H\u00d8STFERIE (G12)",
+    "start": "2027-10-04 10:00:00+00:00",
+    "end": "2027-10-04 11:00:00+00:00"
+  },
+  "mrm1f848u7qgafcukqg0020p1s@google.com": {
+    "summary": "L\u00d8RENSKOG (H) (G11)",
+    "start": "2026-09-13 09:00:00+00:00",
+    "end": "2026-09-13 17:20:00+00:00"
+  },
+  "6un24gm8dts6r05r7tuqq2vq0c@google.com": {
+    "summary": "H\u00d8STFERIE (G12)",
+    "start": "2027-02-24 11:00:00+00:00",
+    "end": "2027-02-24 12:00:00+00:00"
+  },
+  "st423qbothjr23nlgrbuvjvlgo@google.com": {
+    "summary": "DJURG\u00c5RDEN (G11)",
+    "start": "2026-11-21 10:30:00+00:00",
+    "end": "2026-11-21 11:40:00+00:00"
+  },
+  "arrplaef8ashve4t62osri7tks@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-05-08 10:00:00+00:00",
+    "end": "2027-05-08 11:30:00+00:00"
+  },
+  "vsvu1fas4r1m0edua2k4cj3spc@google.com": {
+    "summary": "Treningskamp (G12)",
+    "start": "2027-11-27 11:00:00+00:00",
+    "end": "2027-11-27 12:30:00+00:00"
+  },
+  "qo36s51kb3m512gk9mmnoakb44@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-07-23 14:30:00+00:00",
+    "end": "2027-07-23 16:00:00+00:00"
+  },
+  "1pc40kn35f5dc21pq1ccmcnqc4@google.com": {
+    "summary": "G11 Forsvar - Kontring (G11)",
+    "start": "2026-10-27 15:30:00+00:00",
+    "end": "2026-10-27 16:55:00+00:00"
+  },
+  "risqbv04maf13o9eftatgiokkc@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-08-17 14:30:00+00:00",
+    "end": "2027-08-17 16:00:00+00:00"
+  },
+  "1irm08ba9capqo46abf9sn27ak@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-04-07 14:30:00+00:00",
+    "end": "2027-04-07 16:00:00+00:00"
+  },
+  "uc34flp2ddqn5larpol0q3t78c@google.com": {
+    "summary": "G12 - Trening  (G12)",
+    "start": "2027-03-08 15:30:00+00:00",
+    "end": "2027-03-08 17:00:00+00:00"
+  },
+  "4ge8sk8ueboeosa2lvavjb7rr4@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-05-21 14:30:00+00:00",
+    "end": "2027-05-21 16:00:00+00:00"
+  },
+  "qfctovokg0r9kv5uadq6vc0ai8@google.com": {
+    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
+    "start": "2027-03-08 14:45:00+00:00",
+    "end": "2027-03-08 15:45:00+00:00"
+  },
+  "vmdo9f0ivsk6q3snfm1m777lg0@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-08-11 14:30:00+00:00",
+    "end": "2027-08-11 16:00:00+00:00"
+  },
+  "o0ph93a5u5e27dcv1nf7pc4tqc@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-06-25 14:30:00+00:00",
+    "end": "2027-06-25 16:00:00+00:00"
+  },
+  "i70t0c7ev6ev4trqi0bdr1ee5s@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-04-19 14:30:00+00:00",
+    "end": "2027-04-19 16:00:00+00:00"
+  },
+  "lno9sd67ddk6jdp07dgtq8bgf4@google.com": {
+    "summary": "Korsvoll (H) Treningskamp (G11)",
+    "start": "2026-11-07 11:00:00+00:00",
+    "end": "2026-11-07 12:00:00+00:00"
+  },
+  "6hbfeichpp2crc3pinudj8bcsg@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-05-04 14:30:00+00:00",
+    "end": "2027-05-04 16:00:00+00:00"
+  },
+  "m28k16jla3vbh90iq5a9vfu418@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-12-01 15:30:00+00:00",
+    "end": "2026-12-01 16:50:00+00:00"
+  },
+  "ljscb7dilg9shc7tu5t103e4fk@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-11-05 15:30:00+00:00",
+    "end": "2026-11-05 16:55:00+00:00"
+  },
+  "uuoe6ooifs3r4k1umu8fa4sg8c@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-08-20 14:30:00+00:00",
+    "end": "2027-08-20 16:00:00+00:00"
+  },
+  "m42dh1chd9tsk8q1ltg39e27ug@google.com": {
+    "summary": "ELITETILTAK (G12)",
+    "start": "2027-08-15 10:00:00+00:00",
+    "end": "2027-08-15 11:30:00+00:00"
+  },
+  "qruhv0g5q0jn6dutr8m7mq63oc@google.com": {
+    "summary": "G11 Forsvar - Kontring (G11)",
+    "start": "2026-09-11 14:30:00+00:00",
+    "end": "2026-09-11 15:50:00+00:00"
+  },
   "bup7i3h7sc3a9v5kvqbgbrlatk@google.com": {
     "summary": "Seriekamp (G12)",
     "start": "2027-10-02 10:00:00+00:00",
     "end": "2027-10-02 11:30:00+00:00"
+  },
+  "74d4o09qvmq1lrjol032ejv5ms@google.com": {
+    "summary": "G11 Forsvar - Kontring (G11)",
+    "start": "2026-09-14 14:30:00+00:00",
+    "end": "2026-09-14 15:40:00+00:00"
+  },
+  "edlrcn8bagih9ar1rtbh1vue7o@google.com": {
+    "summary": "KNIKSEN CUP (G12)",
+    "start": "2027-11-12 11:00:00+00:00",
+    "end": "2027-11-12 12:30:00+00:00"
+  },
+  "mgb2r3s622n1ku97cse12k70l4@google.com": {
+    "summary": "H\u00d8STFERIE (G12)",
+    "start": "2027-10-05 10:00:00+00:00",
+    "end": "2027-10-05 11:00:00+00:00"
   },
   "cvkqjinj15dpo4t95odncmdsdk@google.com": {
     "summary": "G12 Forsvar - Kontring (G12)",
@@ -1264,329 +1409,184 @@
     "start": "2027-05-24 14:30:00+00:00",
     "end": "2027-05-24 16:00:00+00:00"
   },
-  "fjrgfa8911mhfdkcoipdr9hmrk@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-08-24 14:30:00+00:00",
-    "end": "2027-08-24 16:00:00+00:00"
+  "6qgelth3qtf0j8lg73mb7j3g2o@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-08-18 17:00:00+00:00",
+    "end": "2027-08-18 18:30:00+00:00"
   },
-  "f1cu5frul29fk3odntfpdipr6s@google.com": {
-    "summary": "G11 Forsvar - Kontring (G11)",
-    "start": "2026-10-30 15:30:00+00:00",
-    "end": "2026-10-30 16:55:00+00:00"
-  },
-  "5spoalk9l5smno198aaaledo4g@google.com": {
-    "summary": "G11 Trening (G11)",
-    "start": "2026-11-19 15:30:00+00:00",
-    "end": "2026-11-19 16:55:00+00:00"
-  },
-  "2oqk2c8d94anpc4mvs14ncmpo0@google.com": {
+  "mtvepiaht96n8deim73ge3b074@google.com": {
     "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-02-12 15:30:00+00:00",
-    "end": "2027-02-12 17:00:00+00:00"
+    "start": "2027-06-23 14:30:00+00:00",
+    "end": "2027-06-23 16:00:00+00:00"
   },
-  "lmvq36qe98l7dtqslp7ce3spjo@google.com": {
+  "9sl6692t13fmkppvroemihn1u0@google.com": {
+    "summary": "Seriekamp (G12)",
+    "start": "2027-04-24 10:00:00+00:00",
+    "end": "2027-04-24 11:30:00+00:00"
+  },
+  "5v83ltiqcju48jjv7bo6takock@google.com": {
     "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-09-20 14:30:00+00:00",
-    "end": "2027-09-20 16:00:00+00:00"
+    "start": "2027-06-11 14:30:00+00:00",
+    "end": "2027-06-11 16:00:00+00:00"
   },
-  "s9210bnhl3tc4o626ep2ipt5o8@google.com": {
+  "75b1a1rone6gjg2uv5kqqqa99g@google.com": {
     "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-06-16 14:30:00+00:00",
-    "end": "2027-06-16 16:00:00+00:00"
+    "start": "2027-11-11 15:30:00+00:00",
+    "end": "2027-11-11 17:00:00+00:00"
   },
-  "58nqhdec6sogg4abfdo5m8ll3c@google.com": {
-    "summary": "G11 Trening (G11)",
-    "start": "2026-08-18 14:30:00+00:00",
-    "end": "2026-08-18 15:50:00+00:00"
+  "f88qll57p4houafoc895mt5058@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-08-06 14:30:00+00:00",
+    "end": "2027-08-06 16:00:00+00:00"
   },
-  "51jr8modfmvmbnkcs3c8nhqnns@google.com": {
-    "summary": "G11 Forsvar - Kontring (G11)",
-    "start": "2026-11-27 15:30:00+00:00",
-    "end": "2026-11-27 16:55:00+00:00"
+  "9m6t74rklmiq6i5r8dokn571d4@google.com": {
+    "summary": "Haugerud G12 (b)",
+    "start": "2026-08-22 13:00:00+00:00",
+    "end": "2026-08-22 14:00:00+00:00"
+  },
+  "gbehemvg5vkbiqkqdqebdhufqs@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-08-09 14:30:00+00:00",
+    "end": "2027-08-09 16:00:00+00:00"
+  },
+  "9fmagqoufpuevc5vvgvr3qe4jk@google.com": {
+    "summary": "Heming (b) (G11)",
+    "start": "2026-08-30 12:30:00+00:00",
+    "end": "2026-08-30 13:40:00+00:00"
+  },
+  "ka77kbk05i3q2i66vh3b5tbbuc@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-11-03 15:30:00+00:00",
+    "end": "2027-11-03 17:00:00+00:00"
+  },
+  "7eaekgak3dd7tbikl82mot97q8@google.com": {
+    "summary": "STJERNE CUP (G11)",
+    "start": "2026-09-05 06:00:00+00:00",
+    "end": "2026-09-05 07:10:00+00:00"
+  },
+  "kib3ugdrtjfclev844ngeqqa4g@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-01-15 15:30:00+00:00",
+    "end": "2027-01-15 17:00:00+00:00"
+  },
+  "lutqslh5nefis4b4uib6pk6mr8@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-12-04 15:30:00+00:00",
+    "end": "2026-12-04 16:30:00+00:00"
   },
   "j5fc3kl6er6gjkb8fpvdetp8jo@google.com": {
     "summary": "G12 Angrep - Gjenvinning (G12)",
     "start": "2027-06-07 14:30:00+00:00",
     "end": "2027-06-07 16:00:00+00:00"
   },
-  "26c0botsvi5eusljjjv65ap3n4@google.com": {
-    "summary": "P\u00c5SKEFERIE (G12)",
-    "start": "2027-03-23 11:00:00+00:00",
-    "end": "2027-03-23 12:00:00+00:00"
-  },
-  "us2quqittn7orue8kl2pg8g0f0@google.com": {
-    "summary": "G11 Trening (G11)",
-    "start": "2026-11-16 15:30:00+00:00",
-    "end": "2026-11-16 16:57:00+00:00"
-  },
-  "t0pa0gbg2na94av94116n179nk@google.com": {
+  "fjrgfa8911mhfdkcoipdr9hmrk@google.com": {
     "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-09-17 14:30:00+00:00",
-    "end": "2027-09-17 16:00:00+00:00"
+    "start": "2027-08-24 14:30:00+00:00",
+    "end": "2027-08-24 16:00:00+00:00"
   },
-  "kaipi76b3b62baapjqqkmufrco@google.com": {
-    "summary": "G11 Trening (G11)",
-    "start": "2026-09-18 14:30:00+00:00",
-    "end": "2026-09-18 15:40:00+00:00"
-  },
-  "91ep0l0ttnpd8360qfhq3kv8sg@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-10-09 14:30:00+00:00",
-    "end": "2026-10-09 15:55:00+00:00"
-  },
-  "ndq0tngfjntrcfrv9hn1vqjjg4@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-09-13 14:30:00+00:00",
-    "end": "2027-09-13 16:00:00+00:00"
-  },
-  "72m4b27gqoh8pe2ca8uuh85rng@google.com": {
+  "59m3nm8p4b6vfoo697uev53920@google.com": {
     "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-11-20 09:00:00+00:00",
-    "end": "2027-11-20 10:30:00+00:00"
+    "start": "2027-05-12 14:30:00+00:00",
+    "end": "2027-05-12 16:00:00+00:00"
   },
-  "3v4ge0803lil318jqfpq9rmrlc@google.com": {
-    "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-11-17 15:30:00+00:00",
-    "end": "2026-11-17 16:50:00+00:00"
-  },
-  "uuoe6ooifs3r4k1umu8fa4sg8c@google.com": {
+  "rjkbblrd9d5nkuap9tocv0qnok@google.com": {
     "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-08-20 14:30:00+00:00",
-    "end": "2027-08-20 16:00:00+00:00"
+    "start": "2027-03-16 15:30:00+00:00",
+    "end": "2027-03-16 17:00:00+00:00"
   },
-  "3ja0lgjuqgn7j61lor7icrerog@google.com": {
+  "iora16ft2bcfbdlomp5qs298h8@google.com": {
     "summary": "Treningskamp (G12)",
-    "start": "2027-02-21 11:00:00+00:00",
-    "end": "2027-02-21 12:30:00+00:00"
+    "start": "2027-01-31 11:00:00+00:00",
+    "end": "2027-01-31 12:30:00+00:00"
   },
-  "o872qavkbi86slge57366l9o74@google.com": {
-    "summary": "H\u00d8STFERIE (G12)",
-    "start": "2027-02-25 11:00:00+00:00",
-    "end": "2027-02-25 12:00:00+00:00"
+  "evl3f2u4vs7bsjj7pkllm961l0@google.com": {
+    "summary": "G12 - Trening (G12)",
+    "start": "2027-10-25 14:30:00+00:00",
+    "end": "2027-10-25 16:00:00+00:00"
   },
-  "8tjme79jlnv9j72j3263dqo27s@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-05-07 14:30:00+00:00",
-    "end": "2027-05-07 16:00:00+00:00"
-  },
-  "uriootkdkj30ltbsoh0cd2jdp8@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-01-06 15:30:00+00:00",
-    "end": "2027-01-06 17:00:00+00:00"
-  },
-  "73cvej6hlfgbnhsdgot3dskq3g@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-02-05 15:30:00+00:00",
-    "end": "2027-02-05 17:00:00+00:00"
-  },
-  "6hbfeichpp2crc3pinudj8bcsg@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-05-04 14:30:00+00:00",
-    "end": "2027-05-04 16:00:00+00:00"
-  },
-  "c60i3knc6v6g6p8gbdtc5kpips@google.com": {
-    "summary": "Ballhentere OBOS LIGAEN (G11)",
-    "start": "2026-10-11 15:00:00+00:00",
-    "end": "2026-10-11 16:00:00+00:00"
-  },
-  "7kqn0jchrba4vaoinstet5n7b0@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-11-24 15:30:00+00:00",
-    "end": "2027-11-24 17:00:00+00:00"
-  },
-  "i5mk50kmpppvhdk6uo735fc3hk@google.com": {
-    "summary": "Heming(b) (G11)",
-    "start": "2026-10-07 17:10:00+00:00",
-    "end": "2026-10-07 18:20:00+00:00"
-  },
-  "tuqof9u8goktdfvc4vc3go5dm0@google.com": {
-    "summary": "Ballhentere OBOS Ligaen (G11)",
-    "start": "2026-10-25 16:00:00+00:00",
-    "end": "2026-10-25 17:00:00+00:00"
-  },
-  "4f9p3ukke976vu5lfe7ked807c@google.com": {
-    "summary": "G12 - Trening  (G12)",
-    "start": "2027-02-01 15:30:00+00:00",
-    "end": "2027-02-01 17:00:00+00:00"
-  },
-  "v4g84r2kf1og74no2qj3k5k8mo@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-10-19 14:30:00+00:00",
-    "end": "2027-10-19 15:30:00+00:00"
-  },
-  "0b5lf25slmh6fb7dpsvbabpiag@google.com": {
-    "summary": "P\u00c5SKEFERIE (G12)",
-    "start": "2027-03-25 11:00:00+00:00",
-    "end": "2027-03-25 12:00:00+00:00"
-  },
-  "8dgtgrlih5h3ba0aoqgljb5otg@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-04-02 14:30:00+00:00",
-    "end": "2027-04-02 16:00:00+00:00"
-  },
-  "049h5vdmf17tfudpu1nmm4klk8@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-01-08 15:30:00+00:00",
-    "end": "2027-01-08 17:00:00+00:00"
-  },
-  "6bhi2jvd6thi7teple8qlpbqjg@google.com": {
-    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
-    "start": "2027-11-01 14:45:00+00:00",
-    "end": "2027-11-01 15:45:00+00:00"
-  },
-  "maobkkfgbes4g3baedtiu3oe98@google.com": {
-    "summary": "Treningskamp (G12)",
-    "start": "2027-07-25 10:00:00+00:00",
-    "end": "2027-07-25 11:30:00+00:00"
-  },
-  "08oispl8n9hkfct2m5rbne628k@google.com": {
-    "summary": "G11 Trening (G11)",
-    "start": "2026-10-26 15:30:00+00:00",
-    "end": "2026-10-26 16:50:00+00:00"
-  },
-  "j7iutmmf5pqlnlvmslj6d038qc@google.com": {
+  "md86ls32vg2jomm8scgnq3t5j4@google.com": {
     "summary": "G11 Forsvar - Kontring (G11)",
-    "start": "2026-10-16 14:30:00+00:00",
-    "end": "2026-10-16 16:00:00+00:00"
+    "start": "2026-11-13 15:30:00+00:00",
+    "end": "2026-11-13 16:55:00+00:00"
   },
-  "tiskd1e3rkgoqoloch8q8vqur8@google.com": {
-    "summary": "ELITETILTAK (G12)",
-    "start": "2027-04-11 10:00:00+00:00",
-    "end": "2027-04-11 11:30:00+00:00"
+  "ujdvbkra5qapq2j1rt4qdfvtbo@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-02-19 15:30:00+00:00",
+    "end": "2027-02-19 17:00:00+00:00"
   },
-  "mf8efck62u3undpssdq3qfg9eg@google.com": {
-    "summary": "FUTURE ELITE CUP (G12)",
-    "start": "2027-05-29 07:00:00+00:00",
-    "end": "2027-05-29 08:30:00+00:00"
+  "mq0mo1lqi9f39c1gghalvgapbc@google.com": {
+    "summary": "G12 Forsvar - Kontring (G12)",
+    "start": "2027-02-10 15:30:00+00:00",
+    "end": "2027-02-10 17:00:00+00:00"
+  },
+  "tlropr8414bhk1dg0q6p08srec@google.com": {
+    "summary": "Treningskamp (G12)",
+    "start": "2027-03-14 11:00:00+00:00",
+    "end": "2027-03-14 12:30:00+00:00"
+  },
+  "30r28entfv05pcqlosdi00mm9k@google.com": {
+    "summary": "ANNERLEDESDAG (G12)",
+    "start": "2027-04-19 10:00:00+00:00",
+    "end": "2027-04-19 11:00:00+00:00"
+  },
+  "t7478idlu18aa0nft811bfovuk@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-10-17 08:00:00+00:00",
+    "end": "2026-10-17 09:30:00+00:00"
   },
   "n3dov02h798kctnv9pdnnddtq8@google.com": {
     "summary": "G12 Angrep - Gjenvinning (G12)",
     "start": "2027-08-23 14:30:00+00:00",
     "end": "2027-08-23 16:00:00+00:00"
   },
-  "0jjb7ag1icb439j9jcbe37hqe0@google.com": {
+  "3h0csf7rpv9rci2c40tchcm7q8@google.com": {
     "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-02-20 09:00:00+00:00",
-    "end": "2027-02-20 10:30:00+00:00"
+    "start": "2027-10-27 14:30:00+00:00",
+    "end": "2027-10-27 16:00:00+00:00"
   },
-  "6k10nla9s32tglt6tafu95dr9k@google.com": {
-    "summary": "Hammarby (G11)",
-    "start": "2026-11-21 16:45:00+00:00",
-    "end": "2026-11-21 17:45:00+00:00"
+  "ides1f83vcn4moeqpj6q2dkra8@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-10-01 14:30:00+00:00",
+    "end": "2027-10-01 16:00:00+00:00"
   },
-  "ljscb7dilg9shc7tu5t103e4fk@google.com": {
+  "tuvuiq3hisdi51s988grb5tnsk@google.com": {
     "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-11-05 15:30:00+00:00",
-    "end": "2026-11-05 16:55:00+00:00"
+    "start": "2026-11-10 15:30:00+00:00",
+    "end": "2026-11-10 17:00:00+00:00"
   },
-  "hsg8p06svib80n6rnkcgumkv30@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-09-18 10:00:00+00:00",
-    "end": "2027-09-18 11:30:00+00:00"
-  },
-  "dip6hm2jr52aqmp5qfa7pfpsj0@google.com": {
-    "summary": "Nordstrand (H) Treningskamp (G11)",
-    "start": "2026-11-01 11:00:00+00:00",
-    "end": "2026-11-01 12:10:00+00:00"
+  "tj5h725ls5rkagkep72v9m9k6o@google.com": {
+    "summary": "G11 Angrep - Gjenvinning (G11)",
+    "start": "2026-09-21 14:30:00+00:00",
+    "end": "2026-09-21 15:55:00+00:00"
   },
   "eouf4am6fori0u7jsc1ceb8bpo@google.com": {
     "summary": "G12 Forsvar - Kontring (G12)",
     "start": "2027-01-20 15:30:00+00:00",
     "end": "2027-01-20 17:00:00+00:00"
   },
-  "3e6e36bf3alr6nj2potqgk5u24@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-06-05 08:00:00+00:00",
-    "end": "2027-06-05 09:30:00+00:00"
+  "st3vq1ctcaui0lad19ui9pvqc8@google.com": {
+    "summary": "G12 Angrep - Gjenvinning (G12)",
+    "start": "2027-11-30 15:30:00+00:00",
+    "end": "2027-11-30 16:30:00+00:00"
   },
-  "4faj0kmp9mkam9mhgll8evr27k@google.com": {
+  "2sn1c22l3vhi3vtpvt71pca5u4@google.com": {
+    "summary": "Treningskamp (G12)",
+    "start": "2027-02-07 11:00:00+00:00",
+    "end": "2027-02-07 12:30:00+00:00"
+  },
+  "3v4ge0803lil318jqfpq9rmrlc@google.com": {
     "summary": "G11 Angrep - Gjenvinning (G11)",
-    "start": "2026-09-25 14:30:00+00:00",
-    "end": "2026-09-25 15:30:00+00:00"
+    "start": "2026-11-17 15:30:00+00:00",
+    "end": "2026-11-17 16:50:00+00:00"
   },
-  "k23utei3o8ek66kdd6urh8g4gc@google.com": {
-    "summary": "HEMING (B) (G11)",
-    "start": "2026-09-13 10:30:00+00:00",
-    "end": "2026-09-13 18:50:00+00:00"
+  "ehu9brt7iesj0vljdl7c9of5rc@google.com": {
+    "summary": "Holmlia (B) (G11)",
+    "start": "2026-09-05 11:00:00+00:00",
+    "end": "2026-09-05 12:10:00+00:00"
   },
-  "nehvb21b18i2gmcodmk1346m9o@google.com": {
-    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
-    "start": "2027-01-19 14:45:00+00:00",
-    "end": "2027-01-19 15:45:00+00:00"
-  },
-  "7padqvl4q7eprqeokpbjp15h9o@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-03-19 15:30:00+00:00",
-    "end": "2027-03-19 17:00:00+00:00"
-  },
-  "uuh5fibjsmng0eq0ekjc6hccj8@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-09-28 14:30:00+00:00",
-    "end": "2027-09-28 16:00:00+00:00"
-  },
-  "st423qbothjr23nlgrbuvjvlgo@google.com": {
-    "summary": "DJURG\u00c5RDEN (G11)",
-    "start": "2026-11-21 10:30:00+00:00",
-    "end": "2026-11-21 11:40:00+00:00"
-  },
-  "s62ed06qfmje6cur2tv0mln2fk@google.com": {
-    "summary": "AUDI CUP (G12)",
-    "start": "2027-07-30 10:00:00+00:00",
-    "end": "2027-07-30 11:30:00+00:00"
-  },
-  "05rv6g7ljr3h6runl2sji1h2lk@google.com": {
-    "summary": "AUDI CUP (G12)",
-    "start": "2027-08-01 10:00:00+00:00",
-    "end": "2027-08-01 11:30:00+00:00"
-  },
-  "gvdejtvgb2qi2u1veodnes51a0@google.com": {
-    "summary": "FUTURE ELITE CUP (G12)",
-    "start": "2027-05-30 07:00:00+00:00",
-    "end": "2027-05-30 08:30:00+00:00"
-  },
-  "4c7n0sfn0i3vkb9kktc61bkuno@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-02-03 15:30:00+00:00",
-    "end": "2027-02-03 17:00:00+00:00"
-  },
-  "h6rjo1g33c3q8ur17qvtnnkrdc@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-10-11 14:30:00+00:00",
-    "end": "2027-10-11 16:00:00+00:00"
-  },
-  "e5ena21mt8igj3oknscp6u8mnc@google.com": {
-    "summary": "G12 Angrep - Gjenvinning (G12)",
-    "start": "2027-10-12 14:30:00+00:00",
-    "end": "2027-10-12 15:30:00+00:00"
-  },
-  "242kug64ck3oddk7erfa8tp46o@google.com": {
-    "summary": "Seriekamp (G12)",
-    "start": "2027-05-01 10:00:00+00:00",
-    "end": "2027-05-01 11:30:00+00:00"
-  },
-  "vuojgnm0us06fr3ndcdmlqu9rk@google.com": {
-    "summary": "AUDI CUP (G12)",
-    "start": "2027-07-31 10:00:00+00:00",
-    "end": "2027-07-31 11:30:00+00:00"
-  },
-  "mjoj3k02pv3glhk7mtsafj7gio@google.com": {
-    "summary": "ELITETILTAK (G12)",
-    "start": "2027-08-14 10:00:00+00:00",
-    "end": "2027-08-14 11:30:00+00:00"
-  },
-  "rkdnhn0ekepvuaqs8kko2tg2ak@google.com": {
-    "summary": "HOLMEN (B) (G11)",
-    "start": "2026-09-13 12:00:00+00:00",
-    "end": "2026-09-13 20:20:00+00:00"
-  },
-  "qlah2gflnu8i94d094ca8sakq4@google.com": {
-    "summary": "G12 Forsvar - Kontring (G12)",
-    "start": "2027-10-20 14:30:00+00:00",
-    "end": "2027-10-20 16:00:00+00:00"
-  },
-  "5879sg7oletvo4fsefrj25fj3g@google.com": {
-    "summary": "MENTALITET/KULTUR M\u00d8TE (G12)",
-    "start": "2027-04-26 13:45:00+00:00",
-    "end": "2027-04-26 14:45:00+00:00"
+  "qheabtbi9d6lokino365kipk2o@google.com": {
+    "summary": "G12 - Trening  (G12)",
+    "start": "2027-01-11 15:30:00+00:00",
+    "end": "2027-01-11 17:00:00+00:00"
   }
 }
